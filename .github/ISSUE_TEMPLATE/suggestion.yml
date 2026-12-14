@@ -1,0 +1,25 @@
+name: Suggestion
+description: An idea for a building, a trade, a feature or an improvement.
+labels: ["suggestion", "to triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One idea per issue, please. Search the [existing issues](../issues?q=is%3Aissue) first.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should the mod do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What would it bring to your village or your game?
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Examples, sketches, screenshots.
