@@ -37,4 +37,9 @@ Coming with the first release: Minecraft 1.21.1, Fabric Loader and Fabric API.
 
 ## License
 
-All rights reserved.
+All rights reserved. In particular:
+
+- **Videos and streams** showing the mod are allowed, monetized or not.
+- **Modpacks** may include the mod, as long as it is downloaded from its official page.
+
+Any other redistribution of the mod or its content is not allowed.
