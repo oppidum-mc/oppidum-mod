@@ -20,7 +20,8 @@ The mod's source code is private. This repository is its public side:
 Open an [issue](../../issues/new/choose) and pick a template. One issue per bug or idea, please.
 Search the existing issues first: if yours is already there, add a 👍 or a comment instead.
 
-New issues are also posted to the `#bug-report` forum of the Discord server.
+New issues are also posted to the `#bug-report` forum of the [Discord server](https://discord.gg/d3N2bKPhEV).
+For questions on how to play, ask there.
 
 ## Privacy
 
