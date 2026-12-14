@@ -26,9 +26,9 @@ New issues are also posted to the `#bug-report` forum of the Discord server.
 
 The mod makes **no Internet connection**. Nothing is collected or sent anywhere.
 
-Its only outside link is the optional Discord status ("Playing Oppidum"): the game talks to the Discord app running
-on the same computer, through its local channel, and to nothing else. You can turn it off in
-*Options > Oppidum*. Showing your village's name and population there is off by default.
+Its only outside link is an optional Discord status ("Playing Oppidum"), **off by default**. If you turn it on in
+*Options > Oppidum*, the game talks to the Discord app running on the same computer, through its local channel, and
+to nothing else. Showing your village's name and population there is a separate option, also off by default.
 
 ## Install
 
