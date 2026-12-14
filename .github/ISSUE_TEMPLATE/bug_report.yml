@@ -1,12 +1,27 @@
 name: Bug report
 description: Something does not work as it should.
-labels: ["bug", "to triage"]
+labels: ["Bug"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for taking the time to report a bug. Please write in English if you can.
-        Search the [existing issues](../issues?q=is%3Aissue) first.
+        Search the [existing issues](../issues?q=is%3Aissue) first. Same bug? Add a 👍 to it instead of commenting.
+        One bug per issue, with a short, specific title (e.g. "Builder won't start the upgrade").
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Builder
+        - Buildings & plans
+        - Villagers & jobs
+        - Interface
+        - Crash
+        - Lag / performance
+        - Other
+    validations:
+      required: true
   - type: textarea
     id: what
     attributes:
@@ -27,8 +42,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Oppidum version
-      placeholder: e.g. 0.1.0
+      label: Mod file name
+      description: The name of the mod's .jar file you are using.
+      placeholder: e.g. oppidum-0.1.0.jar
     validations:
       required: true
   - type: dropdown
@@ -51,5 +67,5 @@ body:
     attributes:
       label: Logs and screenshots
       description: |
-        For a crash, attach the crash report (`crash-reports/` folder) or `logs/latest.log`.
-        Drag files or screenshots here.
+        Screenshots or a video if possible. Attach `logs/latest.log`, and for a crash, the file in the `crash-reports/` folder.
+        Drag files here.
