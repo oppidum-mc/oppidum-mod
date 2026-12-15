@@ -5,7 +5,8 @@
 - The home page lists every page, grouped by type, from their data blocks.
 - A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
 - site/style.css is added to the site.
-- wiki-index.json lists every page with its data, for programs such as the Discord bot. The build fails if two pages
+- wiki-index.json lists every page with its data and the Markdown of its sections, links made absolute, for programs
+  such as the Discord bot. The build fails if two pages
   share an id, a name or an alias, since a search could not tell them apart.
 """
 
@@ -26,6 +27,11 @@ DISCORD = "https://discord.gg/d3N2bKPhEV"
 INDEX = "wiki-index.json"
 INDEX_VERSION = 1
 LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
+# The target of a Markdown link or image, with its optional title: [text](target "title").
+TARGET = re.compile(r"(\]\()([^)\s]+)((?:\s+\"[^\"]*\")?\))")
+FENCE = re.compile(r"^\s*(```|~~~)")
+# Data block fields copied to the index, per page type.
+KEY_FIELDS = {"building": {"unlock": None, "max_level": None, "jobs": []}, "job": {"building": None}, "guide": {}}
 
 # The building of each job that has no page yet, for its icon.
 JOB_BUILDINGS = {"builder": "builders-hut", "courier": "couriers-relay", "miner": "mine", "copyist": "library",
@@ -74,7 +80,7 @@ def on_files(files, config):
         meta = _front_matter(file.content_string)
         if meta.get("type") in real:
             real[meta["type"]].append((meta.get("name", file.name), file.src_uri, meta))
-            index.append(_index_entry(config, files, file, {**meta, "written": True}))
+            index.append((file, {**meta, "written": True}))
 
     soon = {kind: [] for kind, _, _ in SECTIONS}
     for path, texts in sorted(_missing_pages(files).items()):
@@ -91,7 +97,7 @@ def on_files(files, config):
         generated = File.generated(config, path, content=content)
         files.append(generated)
         soon[kind].append((name, path, meta))
-        index.append(_index_entry(config, files, generated, {**meta, "summary": None, "written": False}))
+        index.append((generated, {**meta, "summary": None, "written": False}))
 
     lines = [
         "# Oppidum Wiki",
@@ -128,6 +134,7 @@ def on_files(files, config):
         {title: [uri for _, uri, _ in sorted(real[kind])]} for kind, title, _ in SECTIONS if real[kind]
     ] + [{"Page format": "page-format.md"}]
     config["_wiki_icons"] = {}
+    index = [_index_entry(config, files, file, meta) for file, meta in index]
     _check_unique(index)
     config["_wiki_index"] = index
     return files
@@ -148,7 +155,41 @@ def _index_entry(config, files, file, meta):
         "summary": meta.get("summary"),
         "url": site + file.url,
         "icon": site + icon if icon else None,
+        **{field: meta.get(field, default) for field, default in KEY_FIELDS.get(meta["type"], {}).items()},
+        "sections": _sections(config, files, file) if meta["written"] else [],
     }
+
+
+def _sections(config, files, file):
+    """The page's level-2 sections, in order: their title and their Markdown without the heading line."""
+    text = file.content_string
+    if text.startswith("---"):
+        text = text[text.find("\n---", 3) + 4:]
+    sections = []
+    fenced = False
+    for line in text.split("\n"):
+        if FENCE.match(line):
+            fenced = not fenced
+        elif not fenced and line.startswith("## "):
+            sections.append({"title": line[3:].strip(), "lines": []})
+            continue
+        if sections:
+            sections[-1]["lines"].append(line if fenced else _absolute_links(config, files, file, line))
+    return [{"title": section["title"], "text": "\n".join(section["lines"]).strip("\n")} for section in sections]
+
+
+def _absolute_links(config, files, file, line):
+    """The line with each relative link or image turned into a full address of the website."""
+    def absolute(match):
+        target = match.group(2)
+        if "://" in target or target.startswith(("#", "mailto:")):
+            return match.group(0)
+        path, _, anchor = target.partition("#")
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(file.src_uri), path))
+        page = files.get_file_from_path(path) if path.endswith(".md") else None
+        url = page.url if page else ("" if path == "." else path + ("/" if target.split("#")[0].endswith("/") else ""))
+        return f"{match.group(1)}{config['site_url']}{url}{'#' + anchor if anchor else ''}{match.group(3)}"
+    return TARGET.sub(absolute, line)
 
 
 def _normal(text):

@@ -122,7 +122,16 @@ programs such as the Discord bot's `/wiki` command. It is made by `site/hooks.py
       "written": true,
       "summary": "The village's wood workshop. ...",
       "url": "https://oppidum-mc.github.io/oppidum-mod/buildings/sawmill/",
-      "icon": "https://oppidum-mc.github.io/oppidum-mod/assets/buildings/sawmill.png"
+      "icon": "https://oppidum-mc.github.io/oppidum-mod/assets/buildings/sawmill.png",
+      "unlock": "A finished Builder's Hut in the village.",
+      "max_level": 5,
+      "jobs": ["sawyer"],
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "The Sawmill is the workshop for wood. Its worker, the [Sawyer](https://oppidum-mc.github.io/oppidum-mod/jobs/sawyer/), makes ..."
+        }
+      ]
     }
   ]
 }
@@ -131,6 +140,10 @@ programs such as the Discord bot's `/wiki` command. It is made by `site/hooks.py
 - `written` is `false` for a page that links lead to but that is not written yet. Such a page has `status:
   coming-soon`, no `summary`, no `category` and no `aliases` (`null` or `[]`).
 - `icon` is `null` for a page without an icon (guides, and buildings without a block).
-- `version` changes only if a field is removed or changes meaning.
+- A `building` also has `unlock`, `max_level` and `jobs`, and a `job` has `building`, copied from the data block.
+- `sections` holds the page's level-2 sections in order: the heading's `title`, and the section's `text`, the page's
+  own Markdown without the heading line. Relative links and images in it are turned into full addresses of the
+  website; code blocks are left as they are. A page that is not written has `"sections": []`.
+- `version` changes only if a field is removed or changes meaning. New fields keep the version.
 - The build fails if an `id`, a `name` or an alias leads to two pages, compared in lowercase with letters and digits
   only (`Builder's Hut` and `builders hut` are the same term).
