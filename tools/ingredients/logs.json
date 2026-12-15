@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "drawn:log_side",
+    "top": "drawn:log_top",
+    "bottom": "drawn:log_top"
+  }
+}
