@@ -2,7 +2,7 @@
 type: building
 id: town-hall
 name: Town Hall
-aliases: [townhall, village hall, found a village, village management, reserve, village reserve]
+aliases: [townhall, village hall, village management, reserve, village reserve]
 category: Building
 status: available
 max_level: 5

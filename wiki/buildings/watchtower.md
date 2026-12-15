@@ -2,7 +2,7 @@
 type: building
 id: watchtower
 name: Watchtower
-aliases: [tower, guard tower, guards, defense, zone, chunks, border, alarm, horn, brazier]
+aliases: [tower, guard tower, guards, defense, chunks, border, alarm, horn, brazier]
 category: Military
 status: available
 max_level: 5

@@ -2,7 +2,7 @@
 type: building
 id: infirmary
 name: Infirmary
-aliases: [hospital, sick bay, healing, sickness, medicine]
+aliases: [hospital, sick bay, healing, medicine]
 category: Building
 status: available
 max_level: 5
