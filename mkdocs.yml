@@ -58,9 +58,11 @@ plugins:
         color: "#E0B654"
 
 extra:
+  # The Discord invite: the button in the header (site/overrides/partials/header.html), the home page and the footer.
+  discord: &discord https://discord.gg/d3N2bKPhEV
   social:
     - icon: fontawesome/brands/discord
-      link: https://discord.gg/d3N2bKPhEV
+      link: *discord
       name: Oppidum on Discord
     - icon: fontawesome/brands/github
       link: https://github.com/oppidum-mc/oppidum-mod
