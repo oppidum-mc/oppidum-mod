@@ -2,7 +2,8 @@
 
 - Each page's title is the `name` of its data block, shown with the page's icon, and its `summary` is shown under it.
 - wiki/README.md, the page format, becomes the page "Page format".
-- The home page lists every page, grouped by type, from their data blocks.
+- The home page shows the Discord button (extra.discord in mkdocs.yml) and lists every page, grouped by type, from
+  their data blocks.
 - A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
 - site/style.css is added to the site.
 - wiki-index.json lists every page with its data and the Markdown of its sections, links made absolute, for programs
@@ -23,7 +24,6 @@ from PIL import Image
 
 SITE = Path(__file__).resolve().parent
 SECTIONS = [("building", "Buildings", "buildings"), ("job", "Jobs", "jobs"), ("guide", "Guides", "guides")]
-DISCORD = "https://discord.gg/d3N2bKPhEV"
 INDEX = "wiki-index.json"
 INDEX_VERSION = 1
 LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
@@ -68,6 +68,7 @@ def _missing_pages(files):
 
 
 def on_files(files, config):
+    discord = config["extra"]["discord"]
     readme = files.get_file_from_path("README.md")
     if readme is not None:
         files.remove(readme)
@@ -93,7 +94,7 @@ def on_files(files, config):
                 "summary": "This page is not written yet."}
         content = (f"---\n{yaml.safe_dump(meta, sort_keys=False)}---\n\n"
                    "Its wiki page is not written yet.\n\n"
-                   f"Questions about it? Ask on the [Discord server]({DISCORD}).\n")
+                   f"Questions about it? Ask on the [Discord server]({discord}).\n")
         generated = File.generated(config, path, content=content)
         files.append(generated)
         soon[kind].append((name, path, meta))
@@ -104,7 +105,9 @@ def on_files(files, config):
         "",
         "The documentation of **Oppidum**, a Minecraft mod (Fabric 1.21.1) about realistic medieval villages.",
         "",
-        f"The wiki is being written. Join the [Discord server]({DISCORD}) for news and questions.",
+        "The wiki is being written. News, questions and help are on the Discord server.",
+        "",
+        f"[Join our Discord]({discord}){{ .md-button .discord-button }}",
         "",
     ]
     for kind, title, _ in SECTIONS:
