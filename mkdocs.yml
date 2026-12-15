@@ -27,7 +27,8 @@ theme:
   favicon: assets/favicon.png
   language: en
   features:
-    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.indexes
     - navigation.top
     - search.suggest

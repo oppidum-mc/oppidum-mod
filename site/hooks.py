@@ -2,6 +2,8 @@
 
 - Each page's title is the `name` of its data block, shown with the page's icon, and its `summary` is shown under it.
 - wiki/README.md, the page format, becomes the page "Page format".
+- The menu has one tab per page type; Buildings and Jobs fold their pages by category, and each tab opens on a
+  generated landing page that lists its pages by category.
 - The home page shows the Discord button (extra.discord in mkdocs.yml) with the server's member count, and lists
   every page, grouped by type, from their data blocks.
 - A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
@@ -25,6 +27,10 @@ from PIL import Image
 
 SITE = Path(__file__).resolve().parent
 SECTIONS = [("building", "Buildings", "buildings"), ("job", "Jobs", "jobs"), ("guide", "Guides", "guides")]
+# Order of the categories (the `category` of each page's data block) in the menu and on the landing pages.
+CATEGORIES = ["Building", "Agriculture", "Industry", "Military", "Miscellaneous"]
+# A category's name in the menu and on the landing pages, where it differs: "Buildings > Building" would read oddly.
+CATEGORY_LABELS = {"Building": "Village"}
 INDEX = "wiki-index.json"
 INDEX_VERSION = 1
 LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
@@ -142,15 +148,50 @@ def on_files(files, config):
     lines += ["## About this wiki", "", "- [Page format](page-format.md): how the pages are written.", ""]
     files.append(File.generated(config, "index.md", content="\n".join(lines)))
 
-    # The menu shows the written pages only.
-    config["nav"] = ["index.md"] + [
-        {title: [uri for _, uri, _ in sorted(real[kind])]} for kind, title, _ in SECTIONS if real[kind]
-    ] + [{"Page format": "page-format.md"}]
+    # The menu shows the written pages only: one tab per type, and in Buildings and Jobs one folding group per
+    # category. Each tab opens on a landing page that lists its pages with their icons.
+    nav = [{"Home": ["index.md", {"Page format": "page-format.md"}]}]
+    for kind, title, folder in SECTIONS:
+        if not real[kind]:
+            continue
+        landing = f"{folder}/index.md"
+        groups = _by_category(real[kind])
+        files.append(File.generated(config, landing, content=_landing(files, title, groups, folder)))
+        if len(groups) > 1:
+            nav.append({title: [landing] + [{category: [uri for _, uri, _ in pages]} for category, pages in groups]})
+        else:
+            nav.append({title: [landing] + [uri for _, uri, _ in sorted(real[kind])]})
+    config["nav"] = nav
     config["_wiki_icons"] = {}
     index = [_index_entry(config, files, file, meta) for file, meta in index]
     _check_unique(index)
     config["_wiki_index"] = index
     return files
+
+
+def _by_category(pages):
+    """The pages grouped by category, in the order of CATEGORIES, then any other category by name."""
+    groups = {}
+    for page in sorted(pages):
+        groups.setdefault(page[2].get("category") or "Miscellaneous", []).append(page)
+    order = {category: i for i, category in enumerate(CATEGORIES)}
+    ordered = sorted(groups.items(), key=lambda group: (order.get(group[0], len(order)), group[0]))
+    return [(CATEGORY_LABELS.get(category, category), pages) for category, pages in ordered]
+
+
+def _landing(files, title, groups, folder):
+    """The landing page of a tab: its pages under one heading per category, with their icons and summaries."""
+    lines = [f"# {title}", ""]
+    for category, pages in groups:
+        if len(groups) > 1:
+            lines += [f"## {category}", ""]
+        for name, uri, meta in pages:
+            icon = _icon(files, meta, uri)
+            link = posixpath.relpath(uri, folder)
+            image = f"![]({posixpath.relpath(icon, folder)}){{ .list-icon }} " if icon else ""
+            lines.append(f"- {image}[{name}]({link}): {meta.get('summary', '')}")
+        lines.append("")
+    return "\n".join(lines)
 
 
 def _index_entry(config, files, file, meta):
