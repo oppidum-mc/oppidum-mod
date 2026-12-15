@@ -63,6 +63,8 @@ def on_page_markdown(markdown, page, config, files):
     if name:
         page.meta["title"] = name
     summary = page.meta.get("summary")
+    if summary:
+        page.meta["description"] = summary
     if summary and page.meta.get("type"):
         markdown = f"*{summary}*\n\n{markdown}"
     return markdown

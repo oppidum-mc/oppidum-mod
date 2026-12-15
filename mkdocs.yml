@@ -2,6 +2,7 @@
 # (.github/workflows/wiki-site.yml). The pages stay plain Markdown: site/hooks.py
 # reads their data block to give each page its title and summary.
 site_name: Oppidum Wiki
+site_description: The documentation of Oppidum, a Minecraft mod (Fabric 1.21.1) about realistic medieval villages.
 site_url: https://oppidum-mc.github.io/oppidum-mod/
 repo_url: https://github.com/oppidum-mc/oppidum-mod
 repo_name: oppidum-mc/oppidum-mod
@@ -20,6 +21,7 @@ validation:
 
 theme:
   name: material
+  custom_dir: site/overrides
   language: en
   features:
     - navigation.sections
@@ -46,6 +48,19 @@ theme:
 
 plugins:
   - search
+  # A preview card per page (title and summary) for links shared on Discord and elsewhere.
+  - social:
+      cards_layout_options:
+        background_color: "#795548"
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/d3N2bKPhEV
+      name: Oppidum on Discord
+    - icon: fontawesome/brands/github
+      link: https://github.com/oppidum-mc/oppidum-mod
+      name: Report a bug or suggest an idea
 
 markdown_extensions:
   - tables

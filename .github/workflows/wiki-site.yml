@@ -24,7 +24,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install mkdocs-material==9.*
+      - run: pip install "mkdocs-material[imaging]==9.*"
+      - uses: actions/cache@v4
+        with:
+          key: social-cards-${{ hashFiles('wiki/**', 'mkdocs.yml') }}
+          restore-keys: social-cards-
+          path: .cache
       - run: mkdocs build
       - uses: actions/upload-pages-artifact@v3
         with:
