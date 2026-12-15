@@ -1,0 +1,154 @@
+"""MkDocs hooks for the wiki website.
+
+- Each page's title is the `name` of its data block, shown with the page's icon, and its `summary` is shown under it.
+- wiki/README.md, the page format, becomes the page "Page format".
+- The home page lists every page, grouped by type, from their data blocks.
+- A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
+- site/style.css is added to the site.
+"""
+
+import posixpath
+import re
+from pathlib import Path
+
+import yaml
+from mkdocs.structure.files import File
+from PIL import Image
+
+SITE = Path(__file__).resolve().parent
+SECTIONS = [("building", "Buildings", "buildings"), ("job", "Jobs", "jobs"), ("guide", "Guides", "guides")]
+DISCORD = "https://discord.gg/d3N2bKPhEV"
+LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
+
+# The building of each job that has no page yet, for its icon.
+JOB_BUILDINGS = {"builder": "builders-hut", "courier": "couriers-relay", "miner": "mine", "copyist": "library",
+                 "archer": "watchtower", "swordsman": "watchtower"}
+
+
+def _front_matter(text):
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    return (yaml.safe_load(text[3:end]) or {}) if end > 0 else {}
+
+
+def _icon(files, meta, uri):
+    """Path in the site of the page's icon, or None: a building's block, or the block of a job's building."""
+    folder = posixpath.dirname(uri)
+    page = posixpath.splitext(posixpath.basename(uri))[0]
+    building = {"buildings": page, "jobs": meta.get("building") or JOB_BUILDINGS.get(page)}.get(folder)
+    path = f"assets/buildings/{building}.png"
+    return path if building and files.get_file_from_path(path) else None
+
+
+def _missing_pages(files):
+    """Pages that links lead to but that do not exist: {path: link texts}."""
+    missing = {}
+    for file in files.documentation_pages():
+        for text, target in LINK.findall(file.content_string):
+            if "://" in target:
+                continue
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(file.src_uri), target))
+            if not files.get_file_from_path(path):
+                missing.setdefault(path, set()).add(text)
+    return missing
+
+
+def on_files(files, config):
+    readme = files.get_file_from_path("README.md")
+    if readme is not None:
+        files.remove(readme)
+        files.append(File.generated(config, "page-format.md", content=readme.content_string))
+    files.append(File.generated(config, "assets/style.css", content=(SITE / "style.css").read_text()))
+
+    real = {kind: [] for kind, _, _ in SECTIONS}
+    for file in files.documentation_pages():
+        meta = _front_matter(file.content_string)
+        if meta.get("type") in real:
+            real[meta["type"]].append((meta.get("name", file.name), file.src_uri, meta))
+
+    soon = {kind: [] for kind, _, _ in SECTIONS}
+    for path, texts in sorted(_missing_pages(files).items()):
+        kind = next((kind for kind, _, folder in SECTIONS if path.startswith(folder + "/")), None)
+        if kind is None:
+            continue
+        name = min(texts, key=len)  # "Courier" rather than "Couriers".
+        name = name[0].upper() + name[1:]
+        meta = {"type": kind, "name": name, "status": "coming-soon",
+                "summary": "This page is not written yet."}
+        content = (f"---\n{yaml.safe_dump(meta, sort_keys=False)}---\n\n"
+                   "Its wiki page is not written yet.\n\n"
+                   f"Questions about it? Ask on the [Discord server]({DISCORD}).\n")
+        files.append(File.generated(config, path, content=content))
+        soon[kind].append((name, path, meta))
+
+    lines = [
+        "# Oppidum Wiki",
+        "",
+        "The documentation of **Oppidum**, a Minecraft mod (Fabric 1.21.1) about realistic medieval villages.",
+        "",
+        f"The wiki is being written. Join the [Discord server]({DISCORD}) for news and questions.",
+        "",
+    ]
+    for kind, title, _ in SECTIONS:
+        if not real[kind]:
+            continue
+        lines += [f"## {title}", ""]
+        for name, uri, meta in sorted(real[kind]):
+            icon = _icon(files, meta, uri)
+            image = f"![]({icon}){{ .list-icon }} " if icon else ""
+            lines.append(f"- {image}[{name}]({uri}): {meta.get('summary', '')}")
+        lines.append("")
+    if any(soon.values()):
+        lines += ["## Coming soon", ""]
+        for kind, title, _ in SECTIONS:
+            if soon[kind]:
+                links = []
+                for name, uri, meta in sorted(soon[kind]):
+                    icon = _icon(files, meta, uri)
+                    links.append((f"![]({icon}){{ .list-icon }} " if icon else "") + f"[{name}]({uri})")
+                lines.append(f"- **{title}**: " + ", ".join(links))
+        lines.append("")
+    lines += ["## About this wiki", "", "- [Page format](page-format.md): how the pages are written.", ""]
+    files.append(File.generated(config, "index.md", content="\n".join(lines)))
+
+    # The menu shows the written pages only.
+    config["nav"] = ["index.md"] + [
+        {title: [uri for _, uri, _ in sorted(real[kind])]} for kind, title, _ in SECTIONS if real[kind]
+    ] + [{"Page format": "page-format.md"}]
+    config["_wiki_icons"] = {}
+    return files
+
+
+def on_page_markdown(markdown, page, config, files):
+    uri = page.file.src_uri
+    if uri == "page-format.md":
+        page.meta["title"] = "Page format"
+    status = page.meta.pop("status", None)  # The theme reads `status` as a badge of its own.
+    name = page.meta.get("name")
+    if not name:
+        return markdown
+    page.meta["title"] = name
+    summary = page.meta.get("summary")
+    if summary:
+        page.meta["description"] = summary
+
+    icon = _icon(files, page.meta, uri)
+    heading = f"# {name}"
+    if icon:
+        relative = posixpath.relpath(icon, posixpath.dirname(uri) or ".")
+        heading = f"# ![]({relative}){{ .title-icon }} {name}"
+        page.meta["social"] = {"cards_layout_options": {"logo": _card_icon(config, icon)}}
+    lead = "**Coming soon.** " if status == "coming-soon" else ""
+    lead += f"*{summary}*" if summary and status != "coming-soon" else ""
+    return f"{heading}\n\n{lead}\n\n{markdown}"
+
+
+def _card_icon(config, icon):
+    """The icon enlarged without blurring its pixels, for the page's preview card."""
+    target = Path(".cache/wiki-icons") / icon
+    if not target.exists():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        image = Image.open(Path(config["docs_dir"]) / icon)
+        image.resize((image.width * 3, image.height * 3), Image.Resampling.NEAREST).save(target)
+    return str(target)

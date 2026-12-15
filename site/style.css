@@ -1,0 +1,20 @@
+/* Oppidum colors: night blue and gold, the colors of the seal (wiki/assets/oppidum-seal.png). */
+:root {
+  --md-primary-fg-color: #14213d;
+  --md-primary-fg-color--light: #24375e;
+  --md-primary-fg-color--dark: #0c1528;
+  --md-accent-fg-color: #e0b654;
+}
+[data-md-color-scheme="default"] { --md-typeset-a-color: #8a6a12; }
+[data-md-color-scheme="slate"] {
+  --md-hue: 222;
+  --md-typeset-a-color: #e0b654;
+}
+
+/* Block icons are pixel art: keep their pixels sharp. */
+.title-icon, .list-icon { image-rendering: pixelated; vertical-align: middle; }
+.title-icon { width: 2em; margin-right: .3em; }
+.list-icon { width: 1.6em; margin-right: .2em; }
+
+/* The seal, a bit larger than the theme's default logo. */
+.md-header__button.md-logo img { height: 2rem; }
