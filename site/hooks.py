@@ -5,19 +5,26 @@
 - The home page lists every page, grouped by type, from their data blocks.
 - A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
 - site/style.css is added to the site.
+- wiki-index.json lists every page with its data, for programs such as the Discord bot. The build fails if two pages
+  share an id, a name or an alias, since a search could not tell them apart.
 """
 
+import json
 import posixpath
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
+from mkdocs.exceptions import PluginError
 from mkdocs.structure.files import File
 from PIL import Image
 
 SITE = Path(__file__).resolve().parent
 SECTIONS = [("building", "Buildings", "buildings"), ("job", "Jobs", "jobs"), ("guide", "Guides", "guides")]
 DISCORD = "https://discord.gg/d3N2bKPhEV"
+INDEX = "wiki-index.json"
+INDEX_VERSION = 1
 LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
 
 # The building of each job that has no page yet, for its icon.
@@ -62,10 +69,12 @@ def on_files(files, config):
     files.append(File.generated(config, "assets/style.css", content=(SITE / "style.css").read_text()))
 
     real = {kind: [] for kind, _, _ in SECTIONS}
+    index = []
     for file in files.documentation_pages():
         meta = _front_matter(file.content_string)
         if meta.get("type") in real:
             real[meta["type"]].append((meta.get("name", file.name), file.src_uri, meta))
+            index.append(_index_entry(config, files, file, {**meta, "written": True}))
 
     soon = {kind: [] for kind, _, _ in SECTIONS}
     for path, texts in sorted(_missing_pages(files).items()):
@@ -79,8 +88,10 @@ def on_files(files, config):
         content = (f"---\n{yaml.safe_dump(meta, sort_keys=False)}---\n\n"
                    "Its wiki page is not written yet.\n\n"
                    f"Questions about it? Ask on the [Discord server]({DISCORD}).\n")
-        files.append(File.generated(config, path, content=content))
+        generated = File.generated(config, path, content=content)
+        files.append(generated)
         soon[kind].append((name, path, meta))
+        index.append(_index_entry(config, files, generated, {**meta, "summary": None, "written": False}))
 
     lines = [
         "# Oppidum Wiki",
@@ -117,7 +128,57 @@ def on_files(files, config):
         {title: [uri for _, uri, _ in sorted(real[kind])]} for kind, title, _ in SECTIONS if real[kind]
     ] + [{"Page format": "page-format.md"}]
     config["_wiki_icons"] = {}
+    _check_unique(index)
+    config["_wiki_index"] = index
     return files
+
+
+def _index_entry(config, files, file, meta):
+    """A page as the index shows it. `written` is false for the generated "Coming soon" pages, which have no text."""
+    site = config["site_url"]
+    icon = _icon(files, meta, file.src_uri)
+    return {
+        "id": meta.get("id") or posixpath.splitext(posixpath.basename(file.src_uri))[0],
+        "type": meta["type"],
+        "name": meta.get("name", file.name),
+        "aliases": [str(alias) for alias in meta.get("aliases") or []],
+        "category": meta.get("category"),
+        "status": meta.get("status", "available"),
+        "written": meta["written"],
+        "summary": meta.get("summary"),
+        "url": site + file.url,
+        "icon": site + icon if icon else None,
+    }
+
+
+def _normal(text):
+    """A search term as a program compares it: lowercase, letters and digits only."""
+    return re.sub(r"[^0-9a-z]+", "", text.lower())
+
+
+def _check_unique(index):
+    """Fails the build if an id, a name or an alias leads to two pages."""
+    owners = {}
+    clashes = set()
+    for page in index:
+        for term in {page["id"], page["name"], *page["aliases"]}:
+            key = _normal(term)
+            if key in owners and owners[key] != page["id"]:
+                clashes.add(f"'{term}' ({owners[key]}, {page['id']})")
+            owners.setdefault(key, page["id"])
+    if clashes:
+        raise PluginError("The same search term leads to several pages: " + ", ".join(sorted(clashes)))
+
+
+def on_post_build(config):
+    index = {
+        "version": INDEX_VERSION,
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "site_url": config["site_url"],
+        "pages": sorted(config["_wiki_index"], key=lambda page: (page["type"], page["name"].lower())),
+    }
+    target = Path(config["site_dir"]) / INDEX
+    target.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def on_page_markdown(markdown, page, config, files):

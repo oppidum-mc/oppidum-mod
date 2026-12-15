@@ -99,3 +99,38 @@ in this order, its icon, its name in bold and its bonus. Its crafting recipe fol
 - `oppidum-seal.png` is the Oppidum seal, and `favicon.png` the same seal, small, for the website.
 - In the recipes, Minecraft's items are drawn from the game's own models and textures (Minecraft 1.21.1). The website
   says so at the bottom of every page: "Minecraft textures © Mojang Studios. Not an official Minecraft product."
+
+## Index for programs
+
+Each build of the website also publishes
+[`wiki-index.json`](https://oppidum-mc.github.io/oppidum-mod/wiki-index.json): every page with its data block, for
+programs such as the Discord bot's `/wiki` command. It is made by `site/hooks.py`.
+
+```json
+{
+  "version": 1,
+  "generated_at": "2026-12-15T17:00:00Z",
+  "site_url": "https://oppidum-mc.github.io/oppidum-mod/",
+  "pages": [
+    {
+      "id": "sawmill",
+      "type": "building",
+      "name": "Sawmill",
+      "aliases": ["saw mill", "wood workshop", "woodworking"],
+      "category": "Industry",
+      "status": "available",
+      "written": true,
+      "summary": "The village's wood workshop. ...",
+      "url": "https://oppidum-mc.github.io/oppidum-mod/buildings/sawmill/",
+      "icon": "https://oppidum-mc.github.io/oppidum-mod/assets/buildings/sawmill.png"
+    }
+  ]
+}
+```
+
+- `written` is `false` for a page that links lead to but that is not written yet. Such a page has `status:
+  coming-soon`, no `summary`, no `category` and no `aliases` (`null` or `[]`).
+- `icon` is `null` for a page without an icon (guides, and buildings without a block).
+- `version` changes only if a field is removed or changes meaning.
+- The build fails if an `id`, a `name` or an alias leads to two pages, compared in lowercase with letters and digits
+  only (`Builder's Hut` and `builders hut` are the same term).
