@@ -24,6 +24,8 @@ Each level opens deeper floors. At level 5, the shaft goes down to the bedrock.
 
 1. Craft the **Mine** block, with planks of any wood:
 
+    ![Mine recipe](../assets/recipes/mine_block.png)
+
     ```text
       -    | Stone pickaxe |   -
     Planks |    Lantern    | Planks

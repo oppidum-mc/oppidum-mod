@@ -24,6 +24,8 @@ No animal appears by itself: bring the first pair yourself.
 
 1. Craft the **Ranch** block, with a fence and a log of any wood:
 
+    ![Ranch recipe](../assets/recipes/ranch_block.png)
+
     ```text
     - |   Fence   | -
     - | Hay block | -

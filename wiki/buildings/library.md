@@ -24,6 +24,8 @@ It is also one of the conditions of the City rank, and it makes a day at the [Sc
 
 1. Craft the **Library** block, with planks of any wood:
 
+    ![Library recipe](../assets/recipes/library_block.png)
+
     ```text
       -    | Candle |   -
     Planks |  Book  | Planks

@@ -22,6 +22,8 @@ also a workshop: it makes the **Manured Soil** of the [Farm](farm.md)'s fields a
 
 1. Craft the **Compost Yard** block, with a log of any wood:
 
+    ![Compost Yard recipe](../assets/recipes/compost_yard_block.png)
+
     ```text
     - | Wooden shovel | -
     - |   Composter   | -

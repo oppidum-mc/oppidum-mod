@@ -24,6 +24,8 @@ around the block. Its level is a condition of the village's ranks: see [Village 
 
 1. Craft the **Town Hall** block, with a sign and planks of any wood:
 
+    ![Town Hall recipe](../assets/recipes/town_hall.png)
+
     ```text
       -    |      Sign      |   -
     Planks | Crafting table | Planks

@@ -24,6 +24,8 @@ It only makes what the village is missing. How workshops work: [Workshops](../gu
 
 1. Craft the **Stonemason's Workshop** block:
 
+    ![Stonemason's Workshop recipe](../assets/recipes/stonemason_block.png)
+
     ```text
          -      | Stone bricks |      -
     Cobblestone | Stonecutter  | Cobblestone

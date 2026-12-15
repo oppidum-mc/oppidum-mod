@@ -24,6 +24,8 @@ Its ingots feed the [Forge](forge.md). It only makes what the village is missing
 
 1. Craft the **Smeltery** block:
 
+    ![Smeltery recipe](../assets/recipes/foundry_block.png)
+
     ```text
          -      |   Iron ingot  |      -
     Cobblestone | Blast furnace | Cobblestone
@@ -62,7 +64,7 @@ The furnace, smithing table and cauldrons of its plans are decoration.
 
 ### What it makes
 
-- **Ingots**, at the blast furnaces, from ore only: raw ore first (what the [Mine](mine.md) brings back), then ore
+- **Ingots**, at the blast furnaces, from ore only: raw ore first (what the [Mine](mine.md) and the [Quarry](quarry.md) bring back), then ore
     blocks, then deepslate ores. Never from nuggets, blocks, or melted tools.
 - **Blocks and nuggets**, at its block: 9 ingots for a block, 9 nuggets from an ingot. Also raw ore blocks, mineral
     blocks, netherite ingots (4 netherite scrap and 4 gold ingots) and netherite blocks. It never undoes a block.
@@ -77,7 +79,7 @@ The furnace, smithing table and cauldrons of its plans are decoration.
 
 ### Materials
 
-- Raw iron, copper and gold, from the [Mine](mine.md), the [Quarry](quarry.md) or you.
+- Raw iron, copper and gold, from the [Mine](mine.md), which brings back the most, the [Quarry](quarry.md), or you.
 - Ancient debris, for netherite: bring it yourself from the Nether.
 - Fuel for the blast furnaces, chosen on the **Fuel** page.
 

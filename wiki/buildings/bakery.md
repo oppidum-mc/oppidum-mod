@@ -24,6 +24,8 @@ It only makes what the village is missing. How workshops work: [Workshops](../gu
 
 1. Craft the **Bakery** block, with planks of any wood:
 
+    ![Bakery recipe](../assets/recipes/bakery_block.png)
+
     ```text
       -    |  Wheat  |   -
     Planks | Furnace | Planks
@@ -70,6 +72,8 @@ The Baker works at the crafting table of the plan. The furnace and smokers of it
 
     ![Meat Pie](../assets/items/meat_pie.png)
 
+    ![Meat Pie recipe](../assets/recipes/meat_pie.png)
+
     ```text
       -   |  -   |   -
     Wheat | Beef | Wheat
@@ -91,8 +95,8 @@ straight there.
 
 ## Good to know
 
-- **Pumpkins and sugar**: no job gathers them yet. For pumpkin pies and cakes, bring them to the
-    [Warehouse](warehouse.md) yourself.
+- **Pumpkins and sugar**: no job gathers them, so you supply them. For pumpkin pies and cakes, bring them to the
+    [Warehouse](warehouse.md).
 - **Milk**: from the [Warehouses](warehouse.md), brought by you or milked by the [Ranch](ranch.md) for its own stock.
 - **Eggs** come from the [Ranch](ranch.md)'s chickens.
 - **No worker, no bread**: an empty or paused Bakery makes nothing.

@@ -52,6 +52,8 @@ No tool.
 
 - ![White Coif](../assets/items/white_coif.png) **White Coif**: +2% work and walking speed.
 
+    ![White Coif recipe](../assets/recipes/white_coif.png)
+
     ```text
      -   |  -   |  -
     Wool | Bowl | Wool
@@ -59,6 +61,8 @@ No tool.
     ```
 
 - ![White Apron](../assets/items/white_apron.png) **White Apron**: +2% work and walking speed.
+
+    ![White Apron recipe](../assets/recipes/white_apron.png)
 
     ```text
     Wool |  -   | Wool

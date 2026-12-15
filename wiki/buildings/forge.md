@@ -24,6 +24,8 @@ It only makes what the village is missing. How workshops work: [Workshops](../gu
 
 1. Craft the **Forge** block, with a log of any wood:
 
+    ![Forge recipe](../assets/recipes/forge_block.png)
+
     ```text
     - | Iron ingot | -
     - |   Anvil    | -
@@ -89,6 +91,8 @@ The weapon of the [Mage](../jobs/mage.md) of the [Watchtower](watchtower.md), wh
 sword. You can also craft it yourself:
 
 ![Mage Staff](../assets/items/mage_staff.png)
+
+![Mage Staff recipe](../assets/recipes/mage_staff.png)
 
 ```text
   -   |     -      | Lapis lazuli

@@ -23,6 +23,8 @@ It has no job of its own. You need one before you can order a [Couriers' Relay](
 
 1. Craft the **Warehouse** block, with planks of any wood:
 
+    ![Warehouse recipe](../assets/recipes/warehouse_block.png)
+
     ```text
       -    |  Book  |   -
     Planks | Chest  | Planks

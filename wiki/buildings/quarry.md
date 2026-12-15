@@ -25,6 +25,8 @@ zone.
 
 1. Craft the **Quarry** block:
 
+    ![Quarry recipe](../assets/recipes/quarry_block.png)
+
     ```text
     Stone pickaxe |      -      | Stone shovel
      Cobblestone  | Cobblestone | Cobblestone

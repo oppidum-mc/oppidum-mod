@@ -23,6 +23,8 @@ It is the only building you can order without a Builder's Hut already in the vil
 
 1. Craft the **Builder's Hut** block, with planks of any wood:
 
+    ![Builder's Hut recipe](../assets/recipes/builder_workbench.png)
+
     ```text
       -    |     Paper      |   -
     Planks | Crafting table | Planks

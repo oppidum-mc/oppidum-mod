@@ -56,6 +56,8 @@ At level 1, only a wooden or stone axe without enchantments will do. Higher leve
 
 - ![Woolen Hood](../assets/items/wool_hood.png) **Woolen Hood**: +2% work and walking speed.
 
+    ![Woolen Hood recipe](../assets/recipes/wool_hood.png)
+
     ```text
      -   |  -   |  -
     Wool | Coal | Wool
@@ -63,6 +65,8 @@ At level 1, only a wooden or stone axe without enchantments will do. Higher leve
     ```
 
 - ![Woolen Surcoat](../assets/items/wool_surcoat.png) **Woolen Surcoat**: +2% work and walking speed.
+
+    ![Woolen Surcoat recipe](../assets/recipes/wool_surcoat.png)
 
     ```text
     Wool |  -   | Wool

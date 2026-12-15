@@ -24,6 +24,8 @@ Until a Refectory serves meals, the village eats from the reserve of the [Town H
 
 1. Craft the **Refectory** block, with planks of any wood:
 
+    ![Refectory recipe](../assets/recipes/refectory_block.png)
+
     ```text
       -    |  Bowl  |   -
     Planks | Smoker | Planks

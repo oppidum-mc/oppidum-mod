@@ -22,6 +22,8 @@ the [Cook](../jobs/cook.md) of the Refectory and its bread by the [Bakery](baker
 
 1. Craft the **Tavern** block, with a log of any wood:
 
+    ![Tavern recipe](../assets/recipes/tavern_block.png)
+
     ```text
     - |  Bowl  | -
     - | Barrel | -

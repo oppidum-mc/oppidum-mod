@@ -57,6 +57,8 @@ None. A Courier carries no tool, and has no hotbar: only the food slot every wor
 
 - ![Felt Hat](../assets/items/felt_hat.png) **Felt Hat**: +2% work and walking speed.
 
+    ![Felt Hat recipe](../assets/recipes/felt_hat.png)
+
     ```text
      -   |   -   |  -
     Wool | Paper | Wool
@@ -64,6 +66,8 @@ None. A Courier carries no tool, and has no hotbar: only the food slot every wor
     ```
 
 - ![Shoulder Satchel](../assets/items/shoulder_bag.png) **Shoulder Satchel**: +2% work and walking speed.
+
+    ![Shoulder Satchel recipe](../assets/recipes/shoulder_bag.png)
 
     ```text
     Wool |   -   | Wool

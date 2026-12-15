@@ -23,6 +23,8 @@ It is also one of the conditions of the City rank. See [Village and ranks](../gu
 
 1. Craft the **School** block, with a wooden slab and a log of any wood:
 
+    ![School recipe](../assets/recipes/school_block.png)
+
     ```text
     - | Book | -
     - | Slab | -

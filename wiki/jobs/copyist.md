@@ -53,6 +53,8 @@ each level and what they bring.
 
 - ![Scholar's Cap](../assets/items/scholar_cap.png) **Scholar's Cap**: +2% work and walking speed.
 
+    ![Scholar's Cap recipe](../assets/recipes/scholar_cap.png)
+
     ```text
      -   |    -    |  -
     Wool | Feather | Wool
@@ -60,6 +62,8 @@ each level and what they bring.
     ```
 
 - ![Long Dark Robe](../assets/items/dark_robe.png) **Long Dark Robe**: +2% work and walking speed.
+
+    ![Long Dark Robe recipe](../assets/recipes/dark_robe.png)
 
     ```text
     Wool |    -    | Wool

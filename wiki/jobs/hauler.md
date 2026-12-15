@@ -51,6 +51,8 @@ No tool.
 
 - ![Woolen Hood](../assets/items/wool_hood.png) **Woolen Hood**: +2% work and walking speed.
 
+    ![Woolen Hood recipe](../assets/recipes/wool_hood.png)
+
     ```text
      -   |  -   |  -
     Wool | Coal | Wool
@@ -58,6 +60,8 @@ No tool.
     ```
 
 - ![Woolen Surcoat](../assets/items/wool_surcoat.png) **Woolen Surcoat**: +2% work and walking speed.
+
+    ![Woolen Surcoat recipe](../assets/recipes/wool_surcoat.png)
 
     ```text
     Wool |  -   | Wool

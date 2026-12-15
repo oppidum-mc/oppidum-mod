@@ -42,11 +42,14 @@ No tool.
 - **Wheat**, from the [Farm](../buildings/farm.md).
 - **Raw meat**, for Meat Pies: the [Couriers](courier.md) bring the one the [Warehouse](../buildings/warehouse.md) has
     the most of.
-- **Pumpkins, sugar, eggs and milk**, for pies and cakes.
+- **Pumpkins, sugar, eggs and milk**, for pies and cakes. You supply the pumpkins and the sugar: see the
+    [Bakery](../buildings/bakery.md).
 
 ## Equipment
 
 - ![White Coif](../assets/items/white_coif.png) **White Coif**: +2% work and walking speed.
+
+    ![White Coif recipe](../assets/recipes/white_coif.png)
 
     ```text
      -   |  -   |  -
@@ -55,6 +58,8 @@ No tool.
     ```
 
 - ![White Apron](../assets/items/white_apron.png) **White Apron**: +2% work and walking speed.
+
+    ![White Apron recipe](../assets/recipes/white_apron.png)
 
     ```text
     Wool |  -   | Wool

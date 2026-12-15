@@ -25,6 +25,8 @@ of that rank. See [Inhabitants](../guides/inhabitants.md) for the four sicknesse
 
 1. Craft the **Infirmary** block:
 
+    ![Infirmary recipe](../assets/recipes/infirmary_block.png)
+
     ```text
     - | Glass bottle | -
     - |  White wool  | -

@@ -9,8 +9,10 @@ shown in a wiki page is drawn again.
 For each item, writes wiki/assets/recipes/<item_id>.png. In the pages, the text grid under the image is updated too, so
 that both always show the same recipe.
 
-The items of the mod are drawn from its own models and textures. The ingredients that come from Minecraft are drawn from
-tools/ingredients/, which holds our own drawings: never put Minecraft's textures there.
+The items of the mod are drawn from its own models and textures, and the ingredients that come from Minecraft from the
+models and textures of Minecraft 1.21.1. Those are copied, on first use, from the copy of the game's files published at
+https://github.com/InventivetalentDev/minecraft-assets, into tools/minecraft/; only the files a recipe needs are kept
+there. The chest, which the game draws by code rather than from a model, has its own model in tools/ingredients/.
 
 Needs Pillow (pip install pillow).
 """
@@ -19,6 +21,7 @@ import json
 import math
 import re
 import sys
+import urllib.request
 import zipfile
 from pathlib import Path
 
@@ -28,6 +31,8 @@ ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
 OUTPUT = WIKI / "assets" / "recipes"
 INGREDIENTS = Path(__file__).resolve().parent / "ingredients"
+VANILLA = Path(__file__).resolve().parent / "minecraft"
+MIRROR = "https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/1.21.1/assets/minecraft/"
 
 SCALE = 3  # Size of a drawn pixel in the final image.
 ICON = 16  # Side of an item icon, in drawn pixels.
@@ -43,9 +48,33 @@ ARROW = (122, 84, 46)
 NAMES = {"logs": "Log", "signs": "Sign", "coals": "Coal", "axes": "Axe", "hoes": "Hoe", "wooden_doors": "Door",
          "wooden_fences": "Fence", "wooden_slabs": "Slab", "stone_tool_materials": "Cobblestone"}
 
+# The item shown for an ingredient that accepts any item of a tag.
+TAG_ITEMS = {"logs": "oak_log", "planks": "oak_planks", "signs": "oak_sign", "coals": "coal", "axes": "wooden_axe",
+             "hoes": "wooden_hoe", "wooden_doors": "oak_door", "wooden_fences": "oak_fence",
+             "wooden_slabs": "oak_slab", "stone_tool_materials": "cobblestone", "wool": "white_wool"}
+# Items that the game draws by code: their model is in tools/ingredients/.
+OWN_MODELS = {"chest"}
+
+# Digits of the number of items a recipe gives, 3 x 5 pixels each, as rows of bits.
+DIGITS = {"0": (7, 5, 5, 5, 7), "1": (2, 6, 2, 2, 7), "2": (7, 1, 7, 4, 7), "3": (7, 1, 7, 1, 7), "4": (5, 5, 7, 1, 1),
+          "5": (7, 4, 7, 1, 7), "6": (7, 4, 7, 5, 7), "7": (7, 1, 1, 1, 1), "8": (7, 5, 7, 5, 7), "9": (7, 5, 7, 1, 7)}
+
 SHADES = {"up": 1.0, "down": 0.5, "north": 0.66, "south": 0.66, "east": 0.84, "west": 0.84}
-CUBE = [{"from": [0, 0, 0], "to": [16, 16, 16], "faces": {side: {"texture": "#" + side} for side in SHADES}}]
-SIDES = ("north", "south", "east", "west")
+GUI = {"rotation": [30, 225, 0], "scale": [0.625, 0.625, 0.625]}  # How blocks are seen in the inventory.
+
+
+def vanilla(path):
+    """A file of Minecraft, under assets/minecraft/, copied from the mirror the first time it is needed."""
+    local = VANILLA / path
+    if not local.exists():
+        try:
+            with urllib.request.urlopen(MIRROR + path) as response:
+                data = response.read()
+        except OSError as error:
+            raise LookupError(f"cannot download {path} from Minecraft's files: {error}")
+        local.parent.mkdir(parents=True, exist_ok=True)
+        local.write_bytes(data)
+    return local.read_bytes()
 
 
 class Source:
@@ -63,37 +92,33 @@ class Source:
 
     def texture(self, reference):
         space, _, path = reference.rpartition(":")
-        if space == "drawn":
-            data = (INGREDIENTS / "textures" / f"{path}.png").read_bytes()
-        elif space == "oppidum":
+        if space == "oppidum":
             data = self.read(f"assets/oppidum/textures/{path}.png")
         else:
-            raise LookupError(f"texture {reference} is not ours")
+            data = vanilla(f"textures/{path}.png")
         image = Image.open(io.BytesIO(data)).convert("RGBA")
         return image.crop((0, 0, image.width, min(image.width, image.height)))  # First frame, if animated.
 
     def model(self, reference):
-        """The model with its parents merged: textures, elements, and whether it is a flat icon."""
+        """The model with its parents merged: textures, elements, how it is seen in the inventory, and whether it is
+        a flat icon."""
         space, _, path = reference.rpartition(":")
-        if space in ("", "minecraft"):
-            if path in ("item/generated", "item/handheld"):
-                return {"textures": {}, "flat": True}
-            if path == "block/block":
-                return {"textures": {}}
-            if path == "block/cube_all":
-                return {"textures": {side: "#all" for side in SHADES}, "elements": CUBE}
-            if path == "block/cube_bottom_top":
-                return {"textures": {**{side: "#side" for side in SIDES}, "up": "#top", "down": "#bottom"},
-                        "elements": CUBE}
-            raise LookupError(f"unknown model {reference}")
-        if space == "drawn":
+        if path in ("builtin/generated", "builtin/entity"):
+            if path == "builtin/entity":
+                raise LookupError(f"{reference} is drawn by code: give it a model in tools/ingredients/")
+            return {"textures": {}, "gui": GUI, "flat": True}
+        if space == "own":
             own = json.loads((INGREDIENTS / f"{path}.json").read_text(encoding="utf-8"))
-        else:
+        elif space == "oppidum":
             own = self.json(f"assets/oppidum/models/{path}.json")
-        model = self.model(own["parent"]) if "parent" in own else {"textures": {}}
+        else:
+            own = json.loads(vanilla(f"models/{path}.json").decode("utf-8"))
+        model = self.model(own["parent"]) if "parent" in own else {"textures": {}, "gui": GUI}
         model["textures"] = {**model["textures"], **own.get("textures", {})}
         if "elements" in own:
             model["elements"] = own["elements"]
+        if "gui" in own.get("display", {}):
+            model["gui"] = {**GUI, **own["display"]["gui"]}
         return model
 
 
@@ -128,7 +153,8 @@ def default_uv(side, a, b):
 def draw_model(source, model):
     """A 3D model seen as items are in an inventory."""
     size = ICON * SCALE * SMOOTHING
-    unit = size / 16 * 0.625
+    gui = model["gui"]
+    unit = size / 16 * gui["scale"][0]
     pixels, depths, textures = {}, {}, {}
 
     def texture(name):
@@ -151,7 +177,7 @@ def draw_model(source, model):
                     ox, oy, oz = turn["origin"]
                     x, y, z = rotate((x - ox, y - oy, z - oz), turn["axis"], turn["angle"])
                     x, y, z = x + ox, y + oy, z + oz
-                x, y, z = rotate(rotate((x - 8, y - 8, z - 8), "y", 225), "x", 30)
+                x, y, z = rotate(rotate((x - 8, y - 8, z - 8), "y", gui["rotation"][1]), "x", gui["rotation"][0])
                 points.append((size / 2 + x * unit, size / 2 - y * unit, z))
             texture_points = [(u1 if (i + shift) % 4 in (0, 1) else u2, v1 if (i + shift) % 4 in (0, 3) else v2)
                               for i in range(4)]
@@ -190,7 +216,7 @@ def draw_model(source, model):
 
 def draw_icon(source, reference):
     model = source.model(reference)
-    if "elements" in model:
+    if "elements" in model and not model.get("flat"):
         return draw_model(source, model)
     icon = Image.new("RGBA", (ICON * SCALE, ICON * SCALE))
     for layer in sorted(key for key in model["textures"] if key.startswith("layer")):
@@ -202,7 +228,7 @@ def draw_icon(source, reference):
 def first(ingredient):
     """An ingredient that accepts several items is shown by the first one."""
     ingredient = ingredient[0] if isinstance(ingredient, list) else ingredient
-    return ingredient.get("item") or ingredient["tag"]
+    return ingredient.get("item") or "#" + ingredient["tag"]
 
 
 def grid(recipe):
@@ -221,6 +247,14 @@ def grid(recipe):
             if key != " ":
                 slots[top + y][left + x] = first(recipe["key"][key])
     return slots
+
+
+def ingredient_model(ingredient):
+    space, _, path = ingredient.rpartition(":")
+    if space == "oppidum":
+        return f"oppidum:item/{path}"
+    path = TAG_ITEMS.get(path, path) if ingredient.startswith("#") else path
+    return f"own:{path}" if path in OWN_MODELS else f"minecraft:item/{path}"
 
 
 def name(ingredient):
@@ -266,19 +300,30 @@ def draw_recipe(source, recipe):
         for x in range(3):
             if slots[y][x]:
                 if slots[y][x] not in icons:
-                    space, _, path = slots[y][x].rpartition(":")
-                    reference = f"oppidum:item/{path}" if space == "oppidum" else f"drawn:{path}"
-                    icons[slots[y][x]] = draw_icon(source, reference)
+                    icons[slots[y][x]] = draw_icon(source, ingredient_model(slots[y][x]))
                 offset = (SLOT - 1 - ICON) / 2
                 image.alpha_composite(icons[slots[y][x]], (round((PADDING + x * SLOT + offset) * SCALE),
                                                            round((PADDING + y * SLOT + offset) * SCALE)))
     result = recipe["result"]
-    if result.get("count", 1) != 1:
-        raise LookupError("a recipe that gives several items needs its number drawn")
     icon = draw_icon(source, "oppidum:item/" + result["id"].partition(":")[2])
     offset = (result_slot - ICON) // 2
     image.alpha_composite(icon, ((result_x + offset) * SCALE, (result_y + offset) * SCALE))
+    if result.get("count", 1) != 1:
+        draw_count(image, str(result["count"]), result_x + offset + ICON + 1, result_y + offset + ICON + 1)
     return image, slots
+
+
+def draw_count(image, number, right, bottom):
+    """The number of items given, at the bottom right of the slot, white with a shadow, as the game shows it."""
+    draw = ImageDraw.Draw(image)
+    left = right - 4 * len(number)
+    for shadow, color in ((1, (63, 63, 63, 255)), (0, (255, 255, 255, 255))):
+        for index, digit in enumerate(number):
+            for row, bits in enumerate(DIGITS[digit]):
+                for column in range(3):
+                    if bits >> (2 - column) & 1:
+                        x, y = (left + index * 4 + column + shadow) * SCALE, (bottom - 6 + row + shadow) * SCALE
+                        draw.rectangle((x, y, x + SCALE - 1, y + SCALE - 1), color)
 
 
 def update_pages(item, slots):

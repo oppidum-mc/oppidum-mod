@@ -24,6 +24,8 @@ Its **Deliveries** page shows everything the Couriers bring and take away in the
 
 1. Craft the **Couriers' Relay** block, with planks of any wood:
 
+    ![Couriers' Relay recipe](../assets/recipes/courier_block.png)
+
     ```text
       -    | Leather |   -
     Planks |  Paper  | Planks

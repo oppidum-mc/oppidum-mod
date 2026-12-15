@@ -24,6 +24,8 @@ A Farm is one of the conditions of the Village rank. See [Village and ranks](../
 
 1. Craft the **Farm** block, with any hoe and planks of any wood:
 
+    ![Farm recipe](../assets/recipes/farm_block.png)
+
     ```text
       -    |     Hoe     |   -
     Planks | Wheat seeds | Planks
@@ -101,6 +103,8 @@ else to do, and the Farm asks the [Warehouse](warehouse.md) for 16.
     - **Irrigation Basin**: it waters farmland like a water source, but its water cannot be taken with a bucket and
       does not flow.
 
+        ![Irrigation Basin recipe](../assets/recipes/irrigation_basin.png)
+
         ```text
         Stone bricks |      -       | Stone bricks
         Stone bricks |      -       | Stone bricks
@@ -110,6 +114,8 @@ else to do, and the Farm asks the [Warehouse](warehouse.md) for 16.
     - **Manured Soil**, 8 at a time: it counts as dirt, and a hoe turns it into Manured Farmland. Only the Farmer gets
       the extra harvest, not a player. The [Compost Yard](compost-yard.md) makes it for the fields' sites.
 
+        ![Manured Soil recipe](../assets/recipes/manured_soil.png)
+
         ```text
         Dirt |    Dirt   | Dirt
         Dirt | Bone meal | Dirt
@@ -118,6 +124,8 @@ else to do, and the Farm asks the [Warehouse](warehouse.md) for 16.
 
     - **Dovecote**: it keeps up to 16 seeds (wheat or beetroot) and 64 Pigeon Manure. Right-click it with seeds to add
       some, or empty-handed to see what it holds.
+
+        ![Dovecote recipe](../assets/recipes/dovecote.png)
 
         ```text
         Planks |   Planks  | Planks

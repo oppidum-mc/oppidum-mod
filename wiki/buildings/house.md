@@ -23,6 +23,8 @@ It has no job.
 
 1. Craft the **House** block, with planks and a wooden door of any wood:
 
+    ![House recipe](../assets/recipes/house_block.png)
+
     ```text
     Planks |  Door  | Planks
     Planks | Planks | Planks

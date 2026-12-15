@@ -21,6 +21,8 @@ trees of a **felling zone** that you draw, picks up logs, saplings, sticks and a
 
 1. Craft the **Lumberjack's Hut** block, with any axe, a log and planks of any wood:
 
+    ![Lumberjack's Hut recipe](../assets/recipes/lumberjack_block.png)
+
     ```text
       -    |  Axe   |   -
     Planks |  Log   | Planks

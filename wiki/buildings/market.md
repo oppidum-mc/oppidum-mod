@@ -24,6 +24,8 @@ A finished Market, within the village's borders, is the special condition of the
 
 1. Craft the **Market** block, with wool of any color and planks of any wood:
 
+    ![Market recipe](../assets/recipes/market_block.png)
+
     ```text
      Wool  |   -    |  Wool
     Planks | Barrel | Planks

@@ -21,6 +21,8 @@ with a rod like a player: fish, but also junk and, in open water, treasure.
 
 1. Craft the **Fisherman's Hut** block, with planks of any wood:
 
+    ![Fisherman's Hut recipe](../assets/recipes/fisherman_block.png)
+
     ```text
       -    | Fishing rod |   -
     Planks |    Barrel   | Planks

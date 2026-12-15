@@ -49,6 +49,8 @@ No tool.
 
 - ![Straw Hat](../assets/items/straw_hat.png) **Straw Hat**: +2% work and walking speed.
 
+    ![Straw Hat recipe](../assets/recipes/straw_hat.png)
+
     ```text
      -   |   -   |  -
     Wool | Wheat | Wool
@@ -56,6 +58,8 @@ No tool.
     ```
 
 - ![Peasant Tunic](../assets/items/peasant_tunic.png) **Peasant Tunic**: +2% work and walking speed.
+
+    ![Peasant Tunic recipe](../assets/recipes/peasant_tunic.png)
 
     ```text
     Wool |   -   | Wool
