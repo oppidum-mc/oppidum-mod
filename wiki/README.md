@@ -96,4 +96,5 @@ in this order, its icon, its name in bold and its bonus. Its crafting recipe fol
   `tools/recipe_images.py` from the mod's `.jar` file: never edit them by hand.
 - `assets/buildings/` holds one icon per building, its block as the game shows it, named after the building's `id`
   (`sawmill.png`). They are made by `tools/building_icons.py` from the mod's `.jar` file: never edit them by hand.
+- `oppidum-seal.png` is the Oppidum seal, and `favicon.png` the same seal, small, for the website.
 - No image here comes from Minecraft itself. In the recipes, Minecraft's items are our own drawings.
