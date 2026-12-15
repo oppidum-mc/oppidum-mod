@@ -1,7 +1,10 @@
 name: Wiki website
 
-# Builds the wiki with MkDocs and publishes it on GitHub Pages.
+# Builds the wiki with MkDocs and publishes it on GitHub Pages. A pull request to main is only built: its "build"
+# check is required before merging.
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main, wiki-format-and-sawmill]
     paths: [wiki/**, site/**, mkdocs.yml, .github/workflows/wiki-site.yml]
@@ -12,8 +15,9 @@ permissions:
   pages: write
   id-token: write
 
+# A pull request's build never cancels a publication.
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'pages' }}
   cancel-in-progress: true
 
 jobs:
@@ -36,6 +40,7 @@ jobs:
           path: build/site
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
