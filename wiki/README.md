@@ -14,6 +14,7 @@ Pages are added as the mod gets ready for release. They describe what is in the 
 | [`guides/`](guides/) | One page per general topic (jobs, village ranks, construction…) | `guides/jobs-and-mastery.md` |
 | [`assets/items/`](assets/items/) | Item icons | `assets/items/leather_cap.png` |
 | [`assets/recipes/`](assets/recipes/) | Crafting recipe images | `assets/recipes/leather_cap.png` |
+| [`assets/buildings/`](assets/buildings/) | Building icons: the building's block | `assets/buildings/sawmill.png` |
 
 A page's file name is its `id` followed by `.md`.
 
@@ -93,4 +94,6 @@ in this order, its icon, its name in bold and its bonus. Its crafting recipe fol
 - `assets/recipes/` holds one image per crafting recipe, named after the id of the crafted item:
   `![Leather Cap recipe](../assets/recipes/leather_cap.png)`. These images and the text under them are made by
   `tools/recipe_images.py` from the mod's `.jar` file: never edit them by hand.
+- `assets/buildings/` holds one icon per building, its block as the game shows it, named after the building's `id`
+  (`sawmill.png`). They are made by `tools/building_icons.py` from the mod's `.jar` file: never edit them by hand.
 - No image here comes from Minecraft itself. In the recipes, Minecraft's items are our own drawings.

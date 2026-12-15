@@ -1,0 +1,17 @@
+/* Oppidum colors: night blue and gold, after the seal. */
+:root {
+  --md-primary-fg-color: #14213d;
+  --md-primary-fg-color--light: #24375e;
+  --md-primary-fg-color--dark: #0c1528;
+  --md-accent-fg-color: #c9a227;
+}
+[data-md-color-scheme="default"] { --md-typeset-a-color: #8a6a12; }
+[data-md-color-scheme="slate"] {
+  --md-hue: 222;
+  --md-typeset-a-color: #e0bb4a;
+}
+
+/* Block icons are pixel art: keep their pixels sharp. */
+.title-icon, .list-icon { image-rendering: pixelated; vertical-align: middle; }
+.title-icon { width: 2em; margin-right: .3em; }
+.list-icon { width: 1.6em; margin-right: .2em; }
