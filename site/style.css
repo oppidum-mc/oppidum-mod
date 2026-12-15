@@ -64,3 +64,6 @@
   .discord-button--header::before { width: 1.2rem; height: 1rem; }
   .discord-button--header .discord-button__label { display: none; }
 }
+
+/* The member count badge beside the home page's button. */
+.discord-badge { margin-left: .6rem; vertical-align: middle; }
