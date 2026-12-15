@@ -24,16 +24,16 @@ stock you ask it to keep. It never fills chests with pieces nobody needs.
 
 1. Craft the **Sawmill** block, with logs and planks of any wood:
 
-   ![Sawmill recipe](../assets/recipes/sawmill_block.png)
+    ![Sawmill recipe](../assets/recipes/sawmill_block.png)
 
-   ```text
-     -    |     Log     |   -
-   Planks | Stonecutter | Planks
-   Planks |    Planks   | Planks
-   ```
+    ```text
+      -    |     Log     |   -
+    Planks | Stonecutter | Planks
+    Planks |    Planks   | Planks
+    ```
 
 2. With the block in your inventory, right-click with the **Building Stick** to open the building catalog and choose
-   the Sawmill.
+    the Sawmill.
 3. Place its outline and confirm. The [Builder](../jobs/builder.md) constructs the rest.
 
 Only level 1 is ordered this way. Higher levels are upgrades, started from the **Building** page of the Sawmill's
@@ -66,9 +66,9 @@ Each level keeps the recipes of the levels before it.
 ### What it makes
 
 - Everything Minecraft crafts from wood alone, for all eleven woods: oak, spruce, birch, jungle, acacia, dark oak,
-  mangrove, cherry, bamboo, crimson and warped.
+    mangrove, cherry, bamboo, crimson and warped.
 - Not charcoal, and not recipes that mix wood with something else, such as bookshelves, looms, hanging signs or
-  scaffolding.
+    scaffolding.
 - A recipe family covers every wood: once doors are known, the Sawmill makes doors of all woods.
 
 ### What it makes first
@@ -79,7 +79,7 @@ In this order:
 2. Supplies other buildings need for their work, such as ladders and fences for the [Mine](mine.md).
 3. The minimum stock other buildings ask for.
 4. Its own stock to keep, set on its **Stock** page. Planks of the eleven woods and sticks are listed from the start;
-   add any other piece by holding it and choosing "Add held item".
+    add any other piece by holding it and choosing "Add held item".
 
 It also makes the wooden ingredients other workshops are missing, such as bowls for the [Refectory](refectory.md), or
 planks, sticks and chests for the [Forge](forge.md). [Couriers](../jobs/courier.md) carry them straight to the workshop
@@ -109,11 +109,11 @@ a guard of the [Watchtower](watchtower.md). By default it picks the least valuab
 
 - **Bamboo and Nether wood**: no building gathers bamboo, crimson stems or warped stems. Bring them yourself.
 - **Planks come from raw logs only**: stripped logs and wood blocks are never sawn into planks. If the
-  [Warehouse](warehouse.md) only holds those, the Sawmill asks for logs.
+    [Warehouse](warehouse.md) only holds those, the Sawmill asks for logs.
 - **Stripping needs an axe**: without one, the Sawmill still makes everything else. It asks the
-  [Couriers](../jobs/courier.md) for an axe, and can make a wooden one itself.
+    [Couriers](../jobs/courier.md) for an axe, and can make a wooden one itself.
 - **Full chests**: when the Sawmill's chests are full, the [Sawyer](../jobs/sawyer.md) says so and stops storing.
-  [Couriers](../jobs/courier.md) carry surplus pieces to the [Warehouse](warehouse.md).
+    [Couriers](../jobs/courier.md) carry surplus pieces to the [Warehouse](warehouse.md).
 - **No worker, no production**: an empty or paused Sawmill makes nothing, but what it has already made is still
-  delivered.
+    delivered.
 - **Closed during an upgrade**: its post and its storage are unavailable until the works are done.

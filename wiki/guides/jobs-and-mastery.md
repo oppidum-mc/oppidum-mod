@@ -29,9 +29,9 @@ Buildings with a job have one post at every level, except:
 - [Couriers' Relay](../buildings/couriers-relay.md): 1 [Courier](../jobs/courier.md), 2 from level 3, 3 at level 5.
 - [Library](../buildings/library.md): 1 [Copyist](../jobs/copyist.md), 2 from level 3, 3 at level 5.
 - [Mine](../buildings/mine.md): 1 [Miner](../jobs/miner.md), 2 from level 4; plus 1 [Hauler](../jobs/hauler.md) from
-  level 3.
+    level 3.
 - [Watchtower](../buildings/watchtower.md): 1 [Swordsman](../jobs/swordsman.md); plus 1 [Archer](../jobs/archer.md) from
-  level 3 and 1 [Mage](../jobs/mage.md) at level 5.
+    level 3 and 1 [Mage](../jobs/mage.md) at level 5.
 
 ### Who takes a free post
 
@@ -48,9 +48,9 @@ Open the building's window, then its **Worker** page. It is called **Couriers**,
 buildings that have several of them.
 
 - **Give the post**: click any adult of the village. The list shows their current job, their mastery and their work
-  speed for this post, the fastest first. Their old post becomes free, and the previous worker is left without a job.
+    speed for this post, the fastest first. Their old post becomes free, and the previous worker is left without a job.
 - **Dismiss**: the worker loses their job. With "Automatic", someone else takes the post, never the one you dismissed,
-  unless you give it back to them yourself.
+    unless you give it back to them yourself.
 - **Pause**: the whole building stops, but its workers keep their posts. "Resume" puts them back to work.
 
 ### Losing a job
@@ -60,12 +60,12 @@ Besides a dismissal, a worker loses their job when their building is demolished 
 ## At work
 
 - **Hours**: workers work by day and sleep at night. Only the guards of the [Watchtower](../buildings/watchtower.md) keep
-  watch day and night.
+    watch day and night.
 - **Building under works**: during an upgrade, a move or a demolition, workers keep their post but wait. The
-  [Builder](../jobs/builder.md) and the [Couriers](../jobs/courier.md) go on working on their own building.
+    [Builder](../jobs/builder.md) and the [Couriers](../jobs/courier.md) go on working on their own building.
 - **Missing tool or materials**: the worker waits next to the block of their building.
 - **Breaks**: after 2 to 10 minutes of work without a stop, a worker rests for 30 seconds. The higher their Endurance,
-  the longer they last. A meal or a night's sleep counts as a rest.
+    the longer they last. A meal or a night's sleep counts as a rest.
 - **Not at work**: a worker who is sick, stuck or caught in the dark stops working until it is over.
 
 ## Mastery
@@ -87,9 +87,9 @@ placed, logs cut, deliveries… The page of each job says what earns points.
 | 10 | 2,750 | +25% |
 
 - **One mastery per job**: an inhabitant who changes job starts the new one from what they know of it, and keeps the
-  mastery of the old one for later.
+    mastery of the old one for later.
 - **Guards**: the [Swordsman](../jobs/swordsman.md) and the [Archer](../jobs/archer.md) share the same mastery, called
-  "Guard". The [Mage](../jobs/mage.md) has their own.
+    "Guard". The [Mage](../jobs/mage.md) has their own.
 - **Training**: practice also slowly raises the statistics the job relies on, even once mastery is at its highest.
 
 ### Work speed
@@ -117,7 +117,7 @@ The level of their building decides what workers may use:
 - During an upgrade, the level before the upgrade counts.
 - Fishing rods, bows and shields have no material: only their enchantments are limited.
 - The [Archer](../jobs/archer.md) only wears leather or chainmail, and the [Mage](../jobs/mage.md) wears no armor, at any
-  level.
+    level.
 
 ### What the piece's quality allows
 
@@ -144,17 +144,17 @@ Every job except the guards has an outfit of four pieces: a hat, a top, the Hose
 shows its pieces, how to craft them and what the full set adds.
 
 - **Getting dressed**: put the pieces in the [Warehouse](../buildings/warehouse.md). [Couriers](../jobs/courier.md)
-  deliver them after everything else, and workers put them on. You can also dress a worker yourself, on the
-  **Inventory** page of their window.
+    deliver them after everything else, and workers put them on. You can also dress a worker yourself, on the
+    **Inventory** page of their window.
 - **Changing job**: workers give back the pieces that do not suit their new job. The Hose and the Shoes suit every job
-  but the guards.
+    but the guards.
 - **No protection, no wear**: an outfit does not replace armor, and it never wears out. Without one, workers work as
-  usual.
+    usual.
 
 ## Good to know
 
 - **A post stays empty?** Check that the village has an adult without a job, that "Job assignment" is on "Automatic",
-  and that the building is neither paused nor under works.
+    and that the building is neither paused nor under works.
 - **A worker ignores the tool you gave them?** It is probably too good for the level of their building, or has too many
-  enchantments for its quality.
+    enchantments for its quality.
 - **Upgrading pays twice**: besides its own advantages, a higher level lets workers use better tools.

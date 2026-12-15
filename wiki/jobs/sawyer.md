@@ -21,10 +21,10 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
 ## What they do
 
 - **Sawing**: at the saws of the building (its stonecutters), for planks, sticks, slabs, stairs, pressure plates,
-  buttons and wood blocks.
+    buttons and wood blocks.
 - **Assembling**: at its crafting table, for everything else, such as doors, chests, boats and wooden tools.
 - **Stripping**: at a saw, axe in hand, for stripped logs and stripped wood blocks. Each one wears the axe by one
-  point.
+    point.
 - **Storing**: with nothing left to make, they put away what they produced.
 
 They fetch at most 16 of each ingredient at a time, and never start a piece they cannot finish: they wait for the
@@ -38,9 +38,9 @@ Each craft earns one point of mastery, even when it gives several items: four pl
 ## Tools and supplies
 
 - **Axe**: their only tool, used for stripping only. They take one from the chests of the
-  [Sawmill](../buildings/sawmill.md) and keep it. If there is none, the building asks the [Couriers](courier.md) for one.
+    [Sawmill](../buildings/sawmill.md) and keep it. If there is none, the building asks the [Couriers](courier.md) for one.
 - **Logs**: brought by the [Couriers](courier.md) from the [Warehouse](../buildings/warehouse.md), in the wood to saw.
-  Stems for Nether wood, bamboo for bamboo.
+    Stems for Nether wood, bamboo for bamboo.
 
 At level 1, only a wooden or stone axe without enchantments will do. Higher levels allow better ones: see
 [Jobs and mastery](../guides/jobs-and-mastery.md).
@@ -49,46 +49,46 @@ At level 1, only a wooden or stone axe without enchantments will do. Higher leve
 
 - ![Leather Cap](../assets/items/leather_cap.png) **Leather Cap**: +2% work and walking speed.
 
-  ![Leather Cap recipe](../assets/recipes/leather_cap.png)
+    ![Leather Cap recipe](../assets/recipes/leather_cap.png)
 
-  ```text
-   -   |    -    |  -
-  Wool | Leather | Wool
-   -   |    -    |  -
-  ```
+    ```text
+     -   |    -    |  -
+    Wool | Leather | Wool
+     -   |    -    |  -
+    ```
 
 - ![Leather Apron](../assets/items/leather_apron.png) **Leather Apron**: +2% work and walking speed.
 
-  ![Leather Apron recipe](../assets/recipes/leather_apron.png)
+    ![Leather Apron recipe](../assets/recipes/leather_apron.png)
 
-  ```text
-  Wool |    -    | Wool
-  Wool | Leather | Wool
-   -   |    -    |  -
-  ```
+    ```text
+    Wool |    -    | Wool
+    Wool | Leather | Wool
+     -   |    -    |  -
+    ```
 
 - ![Hose](../assets/items/hose.png) **Hose**: +2% work and walking speed.
 
-  ![Hose recipe](../assets/recipes/hose.png)
+    ![Hose recipe](../assets/recipes/hose.png)
 
-  ```text
-   -   | Wool |  -
-  Wool |  -   | Wool
-   -   |  -   |  -
-  ```
+    ```text
+     -   | Wool |  -
+    Wool |  -   | Wool
+     -   |  -   |  -
+    ```
 
 - ![Shoes](../assets/items/shoes.png) **Shoes**: +2% work and walking speed.
 
-  ![Shoes recipe](../assets/recipes/shoes.png)
+    ![Shoes recipe](../assets/recipes/shoes.png)
 
-  ```text
-     -    | - |    -
-  Leather | - | Leather
-     -    | - |    -
-  ```
+    ```text
+       -    | - |    -
+    Leather | - | Leather
+       -    | - |    -
+    ```
 
 - **All 4 pieces**: +10% chance of an extra piece with each craft, on top of the +8% work and walking speed of the four
-  pieces.
+    pieces.
 
 Craft the pieces yourself at a crafting table, with wool of any color, and put them in the
 [Warehouse](../buildings/warehouse.md): the [Couriers](courier.md) deliver them and the Sawyer puts them on.
@@ -96,10 +96,10 @@ Craft the pieces yourself at a crafting table, with wool of any color, and put t
 ## Good to know
 
 - **Extra pieces**: their Dexterity also gives a chance of an extra piece, from 0% to 20%; the full outfit adds its 10%
-  to it. Never for stripping, nor for items that do not stack, such as tools, swords and boats.
+    to it. Never for stripping, nor for items that do not stack, such as tools, swords and boats.
 - **Piece quality**: the wooden tools and sword they make can be better than Common. The chance grows with their
-  Dexterity and their mastery, and the level of the [Sawmill](../buildings/sawmill.md) sets the best quality possible. A
-  Masterwork or a Masterpiece is announced to all members of the village.
+    Dexterity and their mastery, and the level of the [Sawmill](../buildings/sawmill.md) sets the best quality possible. A
+    Masterwork or a Masterpiece is announced to all members of the village.
 - **Their axe is theirs**: it is never sent to the [Warehouse](../buildings/warehouse.md) or to another building, unlike
-  the wooden axes they make for the village.
+    the wooden axes they make for the village.
 - **They do not use what they make**: a wooden tool or sword they craft goes to the chests, never into their hands.
