@@ -2,7 +2,7 @@
 type: job
 id: mage
 name: Mage
-aliases: [guard, wizard, healer, spells, magic, mana, staff, mage staff]
+aliases: [wizard, spells, magic, mana, staff, mage staff]
 category: Military
 status: available
 building: watchtower

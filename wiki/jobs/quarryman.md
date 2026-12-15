@@ -2,7 +2,7 @@
 type: job
 id: quarryman
 name: Quarryman
-aliases: [quarrier, stone cutter, digger]
+aliases: [quarrier, stone cutter]
 category: Industry
 status: available
 building: quarry

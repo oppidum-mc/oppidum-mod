@@ -2,7 +2,7 @@
 type: job
 id: archer
 name: Archer
-aliases: [guard, bowman, bow, arrows, ranged, shooter]
+aliases: [bowman, bow, arrows, ranged, shooter]
 category: Military
 status: available
 building: watchtower

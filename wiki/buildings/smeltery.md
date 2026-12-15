@@ -2,7 +2,7 @@
 type: building
 id: smeltery
 name: Smeltery
-aliases: [foundry, smelter, smelting, ingots, blast furnace, metal]
+aliases: [foundry, smelting, ingots, blast furnace, metal]
 category: Industry
 status: available
 max_level: 5

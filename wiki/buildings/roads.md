@@ -2,7 +2,7 @@
 type: building
 id: roads
 name: Roads
-aliases: [road, straight road, road turn, crossroads, sloped road, path, street, waymark, blueprint sign]
+aliases: [road, straight road, road turn, crossroads, sloped road, path, street, waymark]
 category: Miscellaneous
 status: available
 max_level: 3

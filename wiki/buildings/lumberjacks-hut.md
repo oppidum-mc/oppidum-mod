@@ -2,7 +2,7 @@
 type: building
 id: lumberjacks-hut
 name: Lumberjack's Hut
-aliases: [lumberjack hut, lumberjacks hut, woodcutter, logging, trees, wood, felling zone]
+aliases: [lumberjack hut, lumberjacks hut, logging, trees, wood, felling zone]
 category: Agriculture
 status: available
 max_level: 5

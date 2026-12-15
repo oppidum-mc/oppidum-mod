@@ -2,7 +2,7 @@
 type: building
 id: mine
 name: Mine
-aliases: [mineshaft, shaft, mining, ores, galleries, floors, minecart]
+aliases: [mineshaft, shaft, mining, ores, galleries, floors]
 category: Industry
 status: available
 max_level: 5
