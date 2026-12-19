@@ -2,8 +2,9 @@
 
 *Last updated: December 19, 2026*
 
-This policy explains what the Oppidum bot on Discord (the "bot") stores, and why. It covers the bot only: the Oppidum
-mod itself makes no Internet connection.
+This policy explains what the Oppidum bot on Discord (the "bot") stores, and why. It covers the bot only, not the
+Oppidum mod, which sends nothing to the bot. For the mod, see the
+[Privacy section of its README](https://github.com/oppidum-mc/oppidum-mod#privacy).
 
 ## What the bot is for
 

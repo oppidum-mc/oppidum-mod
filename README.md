@@ -25,11 +25,15 @@ For questions on how to play, ask there.
 
 ## Privacy
 
-The mod makes **no Internet connection**. Nothing is collected or sent anywhere.
+By default, the mod makes **no Internet connection**. Nothing is collected or sent anywhere.
 
-Its only outside link is an optional Discord status ("Playing Oppidum"), **off by default**. If you turn it on in
-*Options > Oppidum*, the game talks to the Discord app running on the same computer, through its local channel, and
-to nothing else. Showing your village's name and population there is a separate option, also off by default.
+Two options, both **off by default**, change that:
+
+- **Update check**: if you turn it on, the game asks GitHub for the latest version of Oppidum. GitHub sees your IP
+  address, as with any website; nothing else is sent.
+- **Discord status** ("Playing Oppidum"): if you turn it on in *Options > Oppidum*, the game talks to the Discord app
+  running on the same computer, through its local channel, and to nothing else. Showing your village's name and
+  population there is a separate option, also off by default.
 
 ## Install
 
