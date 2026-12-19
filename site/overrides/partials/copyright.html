@@ -1,0 +1,22 @@
+{#-
+  Material for MkDocs 9.x footer copyright (partials/copyright.html), with one addition: the links to the Discord
+  bot's terms and privacy policy (site/legal/), which are in no menu.
+-#}
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  <div class="md-copyright__legal">
+    Discord bot:
+    <a href="{{ 'legal/terms/' | url }}">Terms of Service</a> ·
+    <a href="{{ 'legal/privacy/' | url }}">Privacy Policy</a>
+  </div>
+  {% if not config.extra.generator == false %}
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  {% endif %}
+</div>
