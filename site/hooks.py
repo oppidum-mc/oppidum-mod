@@ -8,6 +8,9 @@
   every page, grouped by type, from their data blocks.
 - A link to a page that does not exist yet leads to a generated "Coming soon" page instead of an error.
 - site/style.css is added to the site.
+- The pages of site/legal/ (the Discord bot's terms and privacy policy) are added under legal/. They are not wiki
+  pages: they stay out of the menu and of wiki-index.json, and the footer links to them
+  (site/overrides/partials/copyright.html).
 - wiki-index.json lists every page with its data and the Markdown of its sections, links made absolute, for programs
   such as the Discord bot. The build fails if two pages
   share an id, a name or an alias, since a search could not tell them apart.
@@ -89,6 +92,8 @@ def on_files(files, config):
         files.remove(readme)
         files.append(File.generated(config, "page-format.md", content=readme.content_string))
     files.append(File.generated(config, "assets/style.css", content=(SITE / "style.css").read_text()))
+    for page in sorted((SITE / "legal").glob("*.md")):
+        files.append(File.generated(config, f"legal/{page.name}", content=page.read_text(encoding="utf-8")))
 
     real = {kind: [] for kind, _, _ in SECTIONS}
     index = []
