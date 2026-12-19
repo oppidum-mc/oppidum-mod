@@ -89,7 +89,8 @@ Close the world or stop the server before you edit it: the file is read when the
     lost.
 - **Sharper textures**: the mod comes with optional 32×32, 64×64 and 128×128 textures for its blocks. Turn one on in
     *Options > Resource Packs*.
-- **No Internet connection**: the mod never connects to the Internet. Its Discord status is optional, off by default, and
-    only talks to the Discord app on your computer.
+- **No Internet connection by default**: two options, both off by default, change that. The update check asks GitHub
+    for the latest version of Oppidum: GitHub sees your IP address, as with any website, and nothing else is sent. The
+    Discord status only talks to the Discord app on your computer.
 - **A problem?** Check the versions first: Minecraft 1.21.1, with Fabric API for that same version. If it still fails,
     [report it](https://github.com/oppidum-mc/oppidum-mod/issues/new/choose) with the `logs/latest.log` file.
