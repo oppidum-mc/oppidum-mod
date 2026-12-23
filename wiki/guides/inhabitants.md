@@ -6,7 +6,7 @@ aliases: [inhabitant, villagers, statistics, stats, hunger, food, sleep, couples
 category: General
 status: available
 summary: Who the inhabitants are, their eight statistics, and how they eat, sleep, form couples, raise children, fall sick and carry things.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -39,8 +39,9 @@ them, but not through walls. Every player sees them, whether they are members of
 
 No icon: they are wandering about, with nothing to report. The items followed by a red **!** are:
 
-- **Apple**: hungry, with nothing to eat in the village;
-- **Chest**: the chests of their building are full;
+- **Apple**: hungry, with nothing to eat in the village. It comes before any other icon, even asleep;
+- **Chest**: the chests of their building are full, or the [Warehouse](../buildings/warehouse.md) for a
+    [Courier](../jobs/courier.md);
 - **Map**: no work zone; draw one;
 - **Water bucket**: no water to fish in;
 - **Spawn eggs**: no pair of animals in the pen;
@@ -84,13 +85,14 @@ trains; mastery itself is explained in [Jobs and mastery](jobs-and-mastery.md).
 ## Experience
 
 Apart from mastery, inhabitants earn experience points from what would give some to a player, directly and without orbs:
-ores they mine, what they take out of a furnace, fish they catch, animals they breed, monsters a guard kills. They hold
-up to 100 points, shown on the **Statistics** page.
+ores they mine, what they take out of a furnace, fish they catch, animals they breed, monsters a guard kills. As for a
+player, iron, copper and gold give some when smelted, not when mined. The **Statistics** page shows their points: 100 at
+most, except for the two jobs that spend levels (see below).
 
 - **Filling bottles**: from 50 points, a worker's building asks the [Couriers](../jobs/courier.md) for empty glass
     bottles, if a [Warehouse](../buildings/warehouse.md) has some. Each time the worker is at the building's chests, they
     turn them into Bottles o' Enchanting, 7 points each, and the Couriers take those to the Warehouse. So keep glass
-    bottles there.
+    bottles there. A [Miner](../jobs/miner.md) can also fill them at the minecarts.
 - **Spending levels**: the [Enchanter](../jobs/enchanter-job.md) and the [Blacksmith](../jobs/blacksmith.md) never fill
     bottles. They throw Bottles o' Enchanting at themselves to gain levels, up to level 30, and spend them on their work.
 - **Death**: all the experience of an inhabitant drops as orbs.
@@ -101,7 +103,8 @@ Inhabitants have a food bar of 20 points, like a player. It goes down over the d
 
 - **Meals**: at 12 or less, they go and eat at the nearest [Refectory](../buildings/refectory.md) in service or open
     [Tavern](../buildings/tavern.md) that has food, or else at the reserve of the [Town Hall](../buildings/town-hall.md).
-    They eat there, one piece at a time, until they are above 12, and bring back what is left, such as an empty bowl.
+    They eat there, one piece at a time, a prepared dish before a carrot or an apple, until they are above 12, and bring
+    back what is left, such as an empty bowl.
 - **Only what they take there**: they never eat what they carry, such as the Farmer's harvest or the Baker's bread. The
     one exception is the Meat Pie: see the [Bakery](../buildings/bakery.md).
 - **Healthy food only**: never rotten flesh, raw chicken, pufferfish or spider eyes, except as a last resort (see
