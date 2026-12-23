@@ -111,8 +111,8 @@ else to do, and the Farm asks the [Warehouse](warehouse.md) for 16.
         Stone bricks | Stone bricks | Stone bricks
         ```
 
-    - **Manured Soil**, 8 at a time: it counts as dirt, and a hoe turns it into Manured Farmland. Only the Farmer gets
-      the extra harvest, not a player. The [Compost Yard](compost-yard.md) makes it for the fields' sites.
+    - **Manured Soil**, 8 at a time: it counts as dirt. Only the Farmer gets the extra harvest, not a player. The
+      [Compost Yard](compost-yard.md) makes it for the fields' sites.
 
         ![Manured Soil recipe](../assets/recipes/manured_soil.png)
 
@@ -121,6 +121,8 @@ else to do, and the Farm asks the [Warehouse](warehouse.md) for 16.
         Dirt | Bone meal | Dirt
         Dirt |    Dirt   | Dirt
         ```
+
+        ![Manured Farmland](../assets/items/manured_farmland.png) A hoe turns it into Manured Farmland.
 
     - **Dovecote**: it keeps up to 16 seeds (wheat or beetroot) and 64 Pigeon Manure. Right-click it with seeds to add
       some, or empty-handed to see what it holds.
