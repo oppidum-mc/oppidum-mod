@@ -9,7 +9,7 @@ max_level: 5
 jobs: []
 unlock: Not available yet.
 summary: The village's garrison. Coming soon, because its job does not exist yet.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -19,7 +19,6 @@ job does not exist yet: the building catalog shows it as "Coming soon", and it c
 
 ## Good to know
 
-- **City rank**: the Barracks is one of the conditions of the City rank, with the [School](school.md) and the
-    [Library](library.md). Until it is available, the Charter shows this condition as "coming soon", and no village can
-    reach the City rank. See [Village and ranks](../guides/village-and-ranks.md).
+- **No rank asks for it**: a village can reach every rank without the Barracks. See
+    [Village and ranks](../guides/village-and-ranks.md).
 - **Defending the village today**: the guards of the [Watchtower](watchtower.md) do it.

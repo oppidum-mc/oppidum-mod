@@ -9,7 +9,7 @@ max_level: 5
 jobs: [compost-maker]
 unlock: A finished Builder's Hut in the village.
 summary: Turns the village's useless leftovers into bone meal, and makes the Manured Soil and bone blocks the village needs.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -86,8 +86,8 @@ Both are known from the start: there is nothing to work out.
 - **Bone block**: 9 bone meal. It never undoes a bone block into bone meal.
 
 Bone meal comes from its own compost first, then from the [Warehouses](warehouse.md). Dirt comes from the Warehouses:
-the [Quarry](quarry.md) and the [Mine](mine.md) bring some back. Manured Soil and bone meal are listed on the **Stock**
-page from the start.
+the [Quarry](quarry.md) and the [Mine](mine.md) bring some back. The **Storage** page lists dirt and bone meal from the
+start, to keep some on site.
 
 ## Good to know
 

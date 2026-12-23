@@ -7,7 +7,7 @@ category: Agriculture
 status: available
 building: lumberjacks-hut
 summary: The Lumberjack's Hut's worker. Fells the trees of its felling zone, picks up what falls, and replants saplings.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -22,7 +22,8 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
 
 By day, in this order of importance:
 
-1. **Finishing the tree they started.**
+1. **Finishing the tree they started**, even after a night, a restart of the game or a change of worker, and taking down
+    their scaffolding.
 2. **Picking up** what has been on the ground for more than 3 minutes, before Minecraft makes it disappear.
 3. **Replanting**: each foot of a tree they cut waits for a sapling of the same species; four for a 2 × 2 trunk. In
     water, a mangrove propagule is planted waterlogged.
@@ -33,9 +34,19 @@ By day, in this order of importance:
 
 ### Felling
 
-They cut the trunks from the bottom up, then, with "Break them", the leaves from the bottom up. Each block breaks like
-for a player: logs with the axe, leaves by hand. They reach blocks up to 5 blocks away, at any height, without climbing,
-as long as they can see them: leaves and trunks do not hide a block, but a hill does.
+They cut the trunks first, then, with "Break them", the leaves from the bottom up. Each block breaks like for a player:
+logs with the axe, leaves by hand.
+
+- **With scaffolding**, they cut the logs within a player's reach: from the ground first, then from the top of a column
+    of scaffolding they build in place of the trunk and climb. For a branch that is too far, they build another column
+    beside the tree, never on the space of a building. They take their columns down before the leaves and before
+    replanting.
+- **Without scaffolding**, or where no column fits, they cut the logs from the ground, up to 5 blocks away and at any
+    height.
+- **Leaves** are always broken from the ground, up to 5 blocks away and at any height.
+
+They must see the block: leaves and trunks do not hide it, but a hill does. Even with "Let them fall", they clear the
+low leaves that bar the way to the trunk.
 
 ### Mastery
 
@@ -46,6 +57,8 @@ points needed for each level and what they bring.
 
 - **Axe**: needed. They take the best one, the fastest on a log, from the hut's chests. Without one, they wait at the
     hut, and the hut asks the [Couriers](courier.md) for one.
+- **Scaffolding**, optional: the hut keeps up to 64. No building makes it: put some in the
+    [Warehouse](../buildings/warehouse.md).
 - **Saplings**: one per foot to replant, if "Replant saplings" is on.
 - **Bone meal**: 16, if "Bone meal on saplings" is on.
 

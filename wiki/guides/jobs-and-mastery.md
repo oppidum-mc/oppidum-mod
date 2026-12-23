@@ -6,7 +6,7 @@ aliases: [jobs, mastery, job assignment, work speed, tool limits, breaks, outfit
 category: General
 status: available
 summary: How inhabitants get a job, when they work, how they get better at it, and which tools they may use.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -63,7 +63,8 @@ Besides a dismissal, a worker loses their job when their building is demolished 
     watch day and night.
 - **Building under works**: during an upgrade, a move or a demolition, workers keep their post but wait. The
     [Builder](../jobs/builder.md) and the [Couriers](../jobs/courier.md) go on working on their own building.
-- **Missing tool or materials**: the worker waits next to the block of their building.
+- **Missing tool or materials**: the worker waits next to the block of their building, with the missing item crossed out
+    in red above their head. See the icons in [Inhabitants](inhabitants.md).
 - **Breaks**: after 2 to 10 minutes of work without a stop, a worker rests for 30 seconds. The higher their Endurance,
     the longer they last. A meal or a night's sleep counts as a rest.
 - **Not at work**: a worker who is sick, stuck or caught in the dark stops working until it is over.

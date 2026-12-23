@@ -9,7 +9,7 @@ max_level: 5
 jobs: [miner, hauler]
 unlock: A finished Builder's Hut in the village.
 summary: A shaft goes down from its pit, floor by floor, with galleries on each floor. Its Miners dig and bring up ores and stone.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -99,8 +99,8 @@ to "Deepest".
 ### What it makes
 
 All the stone comes up: cobblestone, cobbled deepslate, dirt, gravel, andesite, diorite, granite, tuff… and every ore,
-coal, flint, raw iron, copper and gold, redstone, lapis lazuli, diamonds and emeralds. They are listed on the **Stock**
-page from the start, and go to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md).
+coal, flint, raw iron, copper and gold, redstone, lapis lazuli, diamonds and emeralds. They go to the
+[Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum stock set on the **Storage** page.
 
 ### The Floors page
 

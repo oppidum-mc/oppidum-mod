@@ -6,7 +6,7 @@ aliases: [workshop, crafting, craftsman, artisan, recipes, recipe discovery, fam
 category: General
 status: available
 summary: How workshops decide what to make, how their craftsmen work out new recipes, how they choose their fuel, and the quality of the pieces they make.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -27,8 +27,8 @@ order of urgency:
 
 1. the **construction sites** of the [Builder's Huts](../buildings/builders-hut.md);
 2. the **supplies** of the jobs, such as the Mine's slabs, ladders and fences;
-3. the **minimum stock** of the other buildings, set on their **Stock** page;
-4. its **own stock to keep**, on its own **Stock** page.
+3. the **minimum stock** of the other buildings, set on their **Storage** page;
+4. its **own stock to keep**, on its own **Storage** page.
 
 It also makes the tools, weapons and armor that equip a worker, and the ingredients other workshops ask for. What two
 workshops of the same kind already have counts too: two Sawmills do not make the same thing twice.
@@ -92,8 +92,9 @@ The **Wax Tablet** shows these pages for the whole village.
 
 Workshops use Minecraft's recipes, and each one makes every Minecraft recipe made only of its material: wood for the
 Sawmill, stone for the Stonemason's Workshop, metal for the Smeltery and the Forge, and so on. The stonecutter's recipe
-comes first when there is one; otherwise the crafting table's. The worker prefers the recipe whose ingredients the
-workshop or the Warehouses have.
+comes first when there is one; otherwise the crafting table's. When an item has several recipes, the worker prefers the
+one whose ingredients the workshop or the Warehouses have. At the crafting table, they can use them all to make enough:
+Fruit Tarts with the village's apples, then others with its sweet berries.
 
 ## Fuel
 

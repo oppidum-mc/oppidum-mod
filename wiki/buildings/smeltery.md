@@ -9,7 +9,7 @@ max_level: 5
 jobs: [smelter]
 unlock: A finished Builder's Hut in the village.
 summary: The village's metal workshop. Its Smelter smelts ore into ingots in blast furnaces, and makes metal blocks, nuggets, cut copper and netherite.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -74,7 +74,7 @@ The furnace, smithing table and cauldrons of its plans are decoration.
 ### What it makes first
 
 1. What construction sites and other jobs are missing, and the minimum stock of other buildings.
-2. Its own stock, set on its **Stock** page. Iron and copper ingots are listed from the start.
+2. Its own stock, set on its **Storage** page: add ingots or blocks with "Add held item".
 3. The ingots and nuggets the [Forge](forge.md) needs: a [Courier](../jobs/courier.md) carries them straight there.
 
 ### Materials

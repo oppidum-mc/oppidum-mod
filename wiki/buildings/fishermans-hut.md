@@ -9,7 +9,7 @@ max_level: 5
 jobs: [fisherman]
 unlock: A finished Builder's Hut in the village.
 summary: A hut with a pier, built by the water. Its Fisherman fishes with a rod, like a player, for cod, salmon and more.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -66,8 +66,8 @@ Minecraft's fishing loot, Luck of the Sea included: about 85% fish, 10% junk and
 Treasure only comes in open water, as for a player: a 5 × 5 square of water around the bobber, with only air or lily
 pads above.
 
-The four fish (cod, salmon, tropical fish and pufferfish) are listed on the **Stock** page from the start. The catch
-goes to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond that minimum stock.
+The four fish are cod, salmon, tropical fish and pufferfish. The catch goes to the [Warehouse](warehouse.md) with the
+[Couriers](../jobs/courier.md), beyond the minimum stock set on the **Storage** page.
 
 ### Where it fishes
 

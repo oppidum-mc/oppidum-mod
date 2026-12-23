@@ -5,8 +5,8 @@ name: Deliveries and stock
 aliases: [deliveries, requests, stock page, storage page, minimum stock, pickup, collection]
 category: General
 status: available
-summary: How the village's goods move between its buildings, what each building keeps, and how to read the Storage and Stock pages.
-source_commit: e21def0
+summary: How the village's goods move between its buildings, what each building keeps, and how to use the Storage page.
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -45,30 +45,35 @@ picked up. A building keeps:
 **Houses** ask for nothing and keep nothing: what their inhabitants without a job store there also goes to the
 Warehouse, except tools and weapons.
 
-## The Stock page
-
-Most buildings with a job have a **Stock** page, "Stock to keep on site". Not the Warehouse, the Watchtower nor the
-Couriers' Relay.
-
-- The **minimum stock** is what the building keeps on site, **0 by default**: everything else goes to the Warehouse.
-    Couriers never take anything below it, and if some is missing, they bring it from the Warehouse.
-- The page lists the job's products from the start, then the items you add. Columns: **Item**, **To keep**, **On site**.
-- Click a line to select it. The **Quantity** field applies with Enter; − and + change it by 1, by 16 with Shift.
-- **Add held item** adds the item in your hand, with the quantity of the field (16 if empty). **Remove** removes the
-    line: a product of the job goes back to 0.
-- A workshop's minimum stock also serves the whole village's requests: see [Workshops](workshops.md).
-
 ## The Storage page
 
-Every building with chests has a **Storage** page: what its chests and barrels hold, as icons with their total.
+Every building with chests has a **Storage** page: what its chests and barrels hold, as icons with their total. It also
+sets what the building keeps on site.
 
 - Only the chests and barrels of the building's plan count, once the building is built.
 - **Slots**: used slots out of the total, as a bar, red when everything is full.
 - Damage does not matter: 12 worn iron pickaxes show as one icon.
 - **Search…** keeps only the items whose name contains the text. The sort button switches between **Quantity**,
     **Name** and **Category**.
-- **Click an item**: the window closes and the chests that hold it glow for ten seconds, seen through walls. You take
-    and put items in the chests themselves.
+- **Click an item** to select it. A bar shows how many are **On site**, and how many **To keep**. **Show chests** closes
+    the window, and the chests that hold the item glow for ten seconds, seen through walls. You take and put items in
+    the chests themselves.
+
+### What a building keeps on site
+
+The **minimum stock** is what the building keeps on site, **0 by default**: everything else goes to the Warehouse.
+Couriers never take anything below it, and if some is missing, they bring it from the Warehouse. Every building with
+storage has one, except the [Warehouse](../buildings/warehouse.md), where everything starts from.
+
+- **Set it**: select an item, then change **To keep** with − and +, by 1, or by 16 with Shift, or type a number and
+    press Enter. 0 stops keeping the item.
+- **Add held item**, at the top right, keeps 16 of the item in your hand and selects it.
+- **What it shows**: the kept items come first, even when none are left (faded icon), on a green background when there
+    are enough, red when some are missing. The other items follow, under a line.
+- **Items shown from the start**: buildings with a job also list first what the job uses, such as wheat at the
+    [Bakery](../buildings/bakery.md) or bone meal at the [Farm](../buildings/farm.md), with 0 to keep. Some appear with
+    the building's level.
+- A workshop's minimum stock also serves the whole village's requests: see [Workshops](workshops.md).
 
 ## Good to know
 

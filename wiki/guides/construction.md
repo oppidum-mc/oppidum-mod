@@ -6,7 +6,7 @@ aliases: [building stick, catalog, placement, ghost, construction site, build, u
 category: General
 status: available
 summary: How to order a building with the Building Stick, how the Builder builds it, and how to upgrade, repair, demolish or move it.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -90,7 +90,8 @@ Progress and missing materials show in the building's window, on the **Buildings
 the [Town Hall](../buildings/town-hall.md), and on the Builder's Hut's site page.
 
 **Cancelling** a site, from the **Construction sites** page, removes the building from the village. The blocks already
-placed stay; to have them removed too, demolish the building instead.
+placed stay; to have them removed too, demolish the building instead. The Builder takes down the scaffolding of a
+cancelled site before starting the next one.
 
 ## Upgrades
 
@@ -121,8 +122,8 @@ and the members are told. Put the block back yourself and it is fine again.
 Click **Start the repair** on the **Building** page of its window: the Builder puts back every block of the plan and
 removes what was added. The building stays in use during the repair.
 
-Some changes are tolerated: grass on dirt, tilled soil, harvested crops, frozen water, oxidized copper, a gate turned by
-a player, and any block where the plan has a fill block.
+Some changes are tolerated: grass on dirt, tilled soil, the crops of the fields, frozen water, oxidized copper, a
+chipped or damaged anvil, a gate turned by a player, and any block where the plan has a fill block.
 
 ## Demolishing
 

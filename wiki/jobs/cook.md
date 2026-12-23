@@ -7,7 +7,7 @@ category: Building
 status: available
 building: refectory
 summary: The Refectory's worker. Smokes meat, fish and potatoes, and makes soups and stews for the village's meals.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -26,7 +26,8 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
     8 items.
 - **Soups and stews**: at the crafting table, once the Refectory has worked them out: beetroot soup (6 beetroots and a
     bowl), mushroom stew (a red and a brown mushroom, a bowl), rabbit stew (cooked rabbit, a carrot, a baked potato, a
-    mushroom and a bowl). For a rabbit stew, they smoke the rabbit and the potato first.
+    mushroom and a bowl), Fish Soup (cooked cod or salmon, a carrot, a beetroot and a bowl). For a rabbit stew, they
+    smoke the rabbit and the potato first; for a Fish Soup, the fish.
 - **Dried kelp blocks**: 9 dried kelp at the crafting table, once worked out.
 - **Storing**: they keep their dishes on them while they work at the smokers, then put them in the Refectory's chests
     and take the raw food and fuel for what is left to cook.

@@ -9,7 +9,7 @@ max_level: 5
 jobs: [sawyer]
 unlock: A finished Builder's Hut in the village.
 summary: The village's wood workshop. Its Sawyer turns logs into planks, sticks and every all-wood piece the village is missing.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -78,8 +78,7 @@ In this order:
 1. What construction sites are missing.
 2. Supplies other buildings need for their work, such as ladders and fences for the [Mine](mine.md).
 3. The minimum stock other buildings ask for.
-4. Its own stock to keep, set on its **Stock** page. Planks of the eleven woods and sticks are listed from the start;
-    add any other piece by holding it and choosing "Add held item".
+4. Its own stock to keep, set on its **Storage** page: add a piece by holding it and choosing "Add held item".
 
 It also makes the wooden ingredients other workshops are missing, such as bowls for the [Refectory](refectory.md), or
 planks, sticks and chests for the [Forge](forge.md). [Couriers](../jobs/courier.md) carry them straight to the workshop

@@ -18,6 +18,36 @@ their window: **Situation**, **Statistics** and **Inventory**.
 When an inhabitant dies, they drop everything they carry, intact, like a player, and the members are told. Their post
 and their bed are freed.
 
+## Icons above their heads
+
+An icon above an inhabitant's head shows what they are doing. You see it within 24 blocks, without looking straight at
+them, but not through walls. Every player sees them, whether they are members of the village or not.
+
+| Icon | Meaning |
+|---|---|
+| Zzz | Asleep |
+| The icon of their job | At work |
+| Food | Eating |
+| Clock | On a break |
+| Goat horn | Taking shelter after an alarm |
+| Book | At school |
+| Red bed | Sick in bed |
+| Red **!** | Fleeing |
+| Red **?** | Stuck |
+| An item crossed out in red | Missing that item to work |
+| An item followed by a red **!** | Something keeps them from working, or eating |
+
+No icon: they are wandering about, with nothing to report. The items followed by a red **!** are:
+
+- **Apple**: hungry, with nothing to eat in the village;
+- **Chest**: the chests of their building are full;
+- **Map**: no work zone; draw one;
+- **Water bucket**: no water to fish in;
+- **Spawn eggs**: no pair of animals in the pen;
+- **Stone**: nothing left to extract.
+
+"Inhabitant Icons", in *Options > Oppidum*, shows all of them (default), only the problems, or none.
+
 ## Statistics
 
 Each inhabitant has eight statistics, from 1 to 100. Each one has an **innate value**, drawn when they arrive or are

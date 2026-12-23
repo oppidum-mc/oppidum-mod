@@ -9,7 +9,7 @@ max_level: 5
 jobs: [stonemason]
 unlock: A finished Builder's Hut in the village.
 summary: The village's stone workshop. Its Stonemason cuts and fires every stone piece the village is missing, from bricks to slabs and stairs.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -74,8 +74,7 @@ The grindstones of its plans are decoration.
 
 1. What construction sites are missing.
 2. The minimum stock other buildings ask for.
-3. Its own stock to keep, set on its **Stock** page. Stone, stone bricks and polished andesite, diorite and granite are
-    listed from the start.
+3. Its own stock to keep, set on its **Storage** page: add a piece by holding it and choosing "Add held item".
 
 It makes the in-between pieces itself: for stone bricks, it fires cobblestone into stone first, without going through
 the [Warehouse](warehouse.md).

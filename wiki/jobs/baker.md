@@ -6,8 +6,8 @@ aliases: [breadmaker, pastry cook]
 category: Industry
 status: available
 building: bakery
-summary: The Bakery's worker. Bakes bread at the crafting table from wheat, then Meat Pies, pumpkin pies, cakes and hay bales.
-source_commit: e21def0
+summary: The Bakery's worker. Bakes bread at the crafting table from wheat, then Meat Pies, pumpkin pies, cakes, Fruit Tarts and hay bales.
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -31,9 +31,9 @@ word: the Bakery asks the [Couriers](courier.md) for them.
 
 ### Mastery
 
-Each piece made earns one point of mastery: bread, Meat Pie, pumpkin pie, cake or hay bale. Each one also counts towards
-working out the Bakery's next recipe. [Jobs and mastery](../guides/jobs-and-mastery.md) gives the points needed for each
-level and what they bring.
+Each piece made earns one point of mastery: bread, Meat Pie, pumpkin pie, cake, Fruit Tart or hay bale. Each one also
+counts towards working out the Bakery's next recipe. [Jobs and mastery](../guides/jobs-and-mastery.md) gives the points
+needed for each level and what they bring.
 
 ## Tools and supplies
 
@@ -42,8 +42,10 @@ No tool.
 - **Wheat**, from the [Farm](../buildings/farm.md).
 - **Raw meat**, for Meat Pies: the [Couriers](courier.md) bring the one the [Warehouse](../buildings/warehouse.md) has
     the most of.
-- **Pumpkins, sugar, eggs and milk**, for pies and cakes. You supply the pumpkins and the sugar: see the
+- **Pumpkins, sugar, eggs and milk**, for pies and cakes. You supply the sugar: see the
     [Bakery](../buildings/bakery.md).
+- **Apples or sweet berries**, for Fruit Tarts, from the [Lumberjack's Hut](../buildings/lumberjacks-hut.md) and the
+    [Farm](../buildings/farm.md).
 
 ## Equipment
 

@@ -9,7 +9,7 @@ max_level: 5
 jobs: [swordsman, archer, mage]
 unlock: A finished Builder's Hut in the village.
 summary: A stone tower that enlarges the village zone and houses its guards, who keep watch day and night, sound the horn and fight monsters.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -108,6 +108,9 @@ The guards' weapons, shields, arrows and armor stay at the tower: they never go 
 
 Put weapons and armor in the tower's chests, or in the Warehouse: the Couriers bring the guards what they ask for. If no
 Warehouse has a sword or a Mage Staff, the [Forge](forge.md) makes one. No building makes bows.
+
+To keep spare arrows or armor at the tower, add them on its **Storage** page: see
+[Deliveries and stock](../guides/deliveries-and-stock.md).
 
 ## Good to know
 

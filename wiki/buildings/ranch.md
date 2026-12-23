@@ -9,7 +9,7 @@ max_level: 5
 jobs: [breeder]
 unlock: A finished Builder's Hut in the village.
 summary: A pen for sheep, cows, pigs and chickens. Its Breeder shears, milks, breeds and slaughters, for wool, meat, leather, eggs and feathers.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -74,13 +74,12 @@ The loom and beds of its plans are decoration.
 
 ### What it makes
 
-White wool, raw mutton, leather, raw beef, milk buckets, eggs, raw chicken, raw porkchops and feathers are listed on the
-**Stock** page from the start. They go to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond
-that minimum stock.
+White wool, raw mutton, leather, raw beef, milk buckets, eggs, raw chicken, raw porkchops and feathers. They go to the
+[Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum stock set on the **Storage** page.
 
 ### Milk
 
-The Breeder only milks for the milk the village is missing: the stock of milk buckets you set on the **Stock** page (0
+The Breeder only milks for the milk the village is missing: the stock of milk buckets you set on the **Storage** page (0
 by default: no milking), minus what the Ranch and the [Warehouses](warehouse.md) already have.
 
 ### Supplies

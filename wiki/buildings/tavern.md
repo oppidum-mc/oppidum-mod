@@ -9,7 +9,7 @@ max_level: 5
 jobs: [innkeeper]
 unlock: A finished Builder's Hut in the village.
 summary: A second place to eat, open by day. Its Innkeeper keeps the counter and inhabitants eat there seated, from dishes made by the Refectory.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -76,7 +76,7 @@ the [Town Hall](town-hall.md)'s reserve.
 
 ### The menu
 
-The **Menu** page lists the same 22 foods as the Refectory, each one served (✔) or not (✘); a click switches it.
+The **Menu** page lists the same 24 foods as the Refectory, each one served (✔) or not (✘); a click switches it.
 Everything is served by default. It decides what inhabitants take here, and what the Tavern asks for and keeps.
 
 ### Supplies
@@ -85,14 +85,15 @@ The Tavern asks the [Couriers](../jobs/courier.md) for its share: 3 served foods
 Meat Pie to take away per worker. Each inhabitant counts for the place to eat nearest to their bed.
 
 Foods the [Warehouse](warehouse.md) has come first. The rest is made by the [Refectory](refectory.md)'s Cook, on top of
-its own dishes, and by the [Bakery](bakery.md) for bread, and delivered straight to the Tavern.
+its own dishes, and by the [Bakery](bakery.md) for bread, pies and tarts, and delivered straight to the Tavern.
+Elaborate dishes come before the others, as at the Refectory.
 
 ## Good to know
 
 - **It does not replace the reserve**: as long as no [Refectory](refectory.md) serves meals, the
     [Town Hall](town-hall.md)'s reserve stays supplied, because the Tavern closes at night and guards on watch still need
     to eat.
-- **No Refectory, no dishes**: without a Refectory and its Cook, the Tavern only gets what the
-    [Warehouse](warehouse.md) has, and bread.
+- **No Refectory, no dishes**: without a Refectory and its Cook, the Tavern only gets what the [Warehouse](warehouse.md)
+    has, and what the [Bakery](bakery.md) makes.
 - **A closed Tavern** does not count when the village checks whether there is food, for new settlers or for hungry
     inhabitants.
