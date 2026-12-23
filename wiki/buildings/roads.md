@@ -78,8 +78,9 @@ None: roads make nothing, but the inhabitants walk them.
 
 - **Trips along the road**: for a trip of more than 24 blocks, an inhabitant takes the road if it is shorter for them.
     On the road, each block counts as only two thirds of its length, so they accept a detour of up to 50% to follow it.
-- **Waymarks**: with each section, the Builder places invisible markers, called waymarks, without any material. They
-    are what the inhabitants follow. A missing waymark makes the section need repair, and the Builder puts it back.
+- ![Waymark](../assets/items/waymark.png) **Waymarks**: with each section, the Builder places invisible markers,
+    called waymarks, without any material. They are what the inhabitants follow. A missing waymark makes the section
+    need repair, and the Builder puts it back.
 - **Sloped roads**: on uneven ground, chain Sloped Roads to climb higher, with Straight Roads in between to soften the
     climb. Small bumps are flattened under Straight Roads.
 
