@@ -6,14 +6,14 @@ aliases: [command, slash commands, admin commands, operator, cheats]
 category: General
 status: available
 summary: All the /oppidum commands, for players, for creative singleplayer and for server administrators.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
 
 All the mod's commands start with `/oppidum`. What you can use depends on who you are:
 
-- **Player on a server**: no command. You do not need any to play.
+- **Player on a server**: only `/oppidum info`. You do not need any command to play.
 - **Your own singleplayer world**: a few commands, most of them in Creative mode.
 - **Operator**: all the commands of a server, with permission level 2 or higher. In singleplayer, you are an operator if
     commands (cheats) are allowed in the world.
@@ -22,7 +22,10 @@ When you open your world to LAN, your guests do not get the rights you have as i
 
 ## For players
 
-Everything is done in the game, without commands:
+- `/oppidum info`: opens the "About Oppidum" window, with the version of the mod and what is new in it. Every player can
+    use it, on any server. It is also in *Options > Oppidum*: see [Installation](installation.md).
+
+Everything else is done in the game, without commands:
 
 - **Order a building**: right-click with the **Building Stick**.
 - **Go back to a placement in progress**: right-click with the **Building Stick** again, or press **B** ("Reopen
@@ -47,7 +50,7 @@ game suggests. Only inhabitants near a player can be found.
 ### Removing a building or a village
 
 - `/oppidum building destroy <position>`: removes a whole building at once, whatever its state. What its chests hold
-    drops on the ground.
+    drops on the ground. The scaffolding columns of its works go too, and are lost.
 - `/oppidum village dissolve <position>`: dissolves the village whose [Town Hall](../buildings/town-hall.md) is at this
     position. Its buildings stay in the world, but its inhabitants no longer have a village. Stand near the
     [Town Hall](../buildings/town-hall.md) when you use it.

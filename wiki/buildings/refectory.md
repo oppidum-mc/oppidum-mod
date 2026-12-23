@@ -9,7 +9,7 @@ max_level: 5
 jobs: [cook]
 unlock: A finished Builder's Hut in the village.
 summary: The village's kitchen and dining hall. Its Cook smokes meat and fish and makes soups, and hungry inhabitants come to eat at its chests.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -55,7 +55,7 @@ Each level keeps the recipes of the levels before it.
 | 2 | 3 | 1 | 2 | 3 | Beetroot soup |
 | 3 | 3 | 2 | 3 | 7 | Mushroom stew |
 | 4 | 3 | 2 | 4 | 10 | Rabbit stew |
-| 5 | 3 | 2 | 4 | 11 | - |
+| 5 | 3 | 2 | 4 | 11 | Fish Soup |
 
 - **Smokers**: the smokers of the plan, the only ones the Cook uses. The furnace, cauldron and campfire of the plans
     are decoration.
@@ -69,30 +69,48 @@ Each level keeps the recipes of the levels before it.
 
 - **At the smokers**, known from level 1: cooked beef, porkchop, chicken, mutton, rabbit, cod and salmon, baked
     potatoes and dried kelp.
-- **At the crafting table**, once worked out: beetroot soup, mushroom stew, rabbit stew and dried kelp blocks.
+- **At the crafting table**, once worked out: beetroot soup, mushroom stew, rabbit stew, Fish Soup and dried kelp
+    blocks.
+- **Fish Soup**, a food of the mod: a cooked cod or salmon, a carrot, a beetroot and a bowl. It is as filling as a
+    rabbit stew, and gives the bowl back.
+
+    ![Fish Soup](../assets/items/fish_soup.png)
+
+    ![Fish Soup recipe](../assets/recipes/fish_soup.png)
+
+    ```text
+    Cooked cod | Carrot | Beetroot
+       Bowl    |   -    |    -
+        -      |   -    |    -
+    ```
 
 It only cooks what the meals are missing. The **Recipes** page shows each recipe as "Known", "Lv. N" or
 "Undiscovered", with the progress of the next one.
 
 ### The menu
 
-The **Menu** page lists 22 foods, each one served (✔) or not (✘); a click switches it. Everything is served by default.
+The **Menu** page lists 24 foods, each one served (✔) or not (✘); a click switches it. Everything is served by default.
 
 The menu decides what inhabitants take, what the Cook cooks, and what the Refectory asks for and keeps: the eight smoker
-dishes, bread, cookies, meat pie, pumpkin pie, mushroom stew, beetroot soup, rabbit stew, carrots, apples, beetroots,
-melon slices, sweet berries, glow berries and dried kelp.
+dishes, bread, cookies, meat pie, pumpkin pie, Fruit Tart, mushroom stew, beetroot soup, rabbit stew, Fish Soup,
+carrots, apples, beetroots, melon slices, sweet berries, glow berries and dried kelp.
 
 Raw meat, raw fish and raw potatoes are never served at the Refectory: they are for the Cook.
 
 ### Meals
 
 - A hungry inhabitant goes to the nearest chest that has a served food, among all the Refectories and open
-    [Taverns](tavern.md). They take one food, eat it there and put back the leftovers, such as the empty bowl.
+    [Taverns](tavern.md). They take one food, a prepared dish before a raw one such as a carrot, eat it there and put
+    back the leftovers, such as the empty bowl.
 - The Refectory asks the [Couriers](../jobs/courier.md) for its share: 3 served foods per inhabitant who eats there,
     plus one [Meat Pie](bakery.md) to take away per worker. Each inhabitant counts for the place to eat nearest to their
     bed.
-- Foods the [Warehouse](warehouse.md) already has come first. The rest is made: smoked dishes and soups by the Cook,
-    bread by the [Bakery](bakery.md), and the dishes of the [Taverns](tavern.md) too.
+- What is ready comes first, here or in the [Warehouse](warehouse.md). The rest is made or brought, in this order:
+    elaborate dishes (soups, stews, pumpkin pies and Fruit Tarts), from the highest level down; foods served as they
+    are, such as carrots; then bread and smoked dishes. The ingredients of the elaborate dishes are set aside for them.
+    When the village does not have enough for all its meals, it follows the order of the menu instead.
+- Smoked dishes, soups and stews are made by the Cook, those of the [Taverns](tavern.md) too; bread, pies and tarts by
+    the [Bakery](bakery.md).
 - It also asks for the raw food, bowls and fuel the Cook needs. Bowls come from the [Sawmill](sawmill.md).
 
 ## Good to know

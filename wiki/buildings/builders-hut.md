@@ -9,7 +9,7 @@ max_level: 5
 jobs: [builder]
 unlock: Nothing, it is the first building of a new village.
 summary: The home of the Builder, who constructs, repairs, upgrades, demolishes and moves every building of the village.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -67,8 +67,8 @@ The Builder's Hut makes nothing. It stores what its construction sites need:
 
 - the materials of its current site;
 - the blocks of a building it takes down to move it;
-- the scaffolding of its sites;
-- the stock you ask it to keep, on its **Stock** page.
+- the scaffolding of its sites, and that of a cancelled site, which its Builder takes down before the next one;
+- the stock you ask it to keep, on its **Storage** page.
 
 Everything else goes to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md).
 
@@ -90,7 +90,8 @@ built at once.
 ## Good to know
 
 - **Scaffolding**: for sites taller than a player can reach, the hut asks the [Couriers](../jobs/courier.md) for
-    Minecraft's scaffolding. Without any in the village, the site goes on, more slowly. See [Builder](../jobs/builder.md).
+    Minecraft's scaffolding. Without any in the village, the site goes on, more slowly, as long as the Builder finds a
+    spot to work from. See [Builder](../jobs/builder.md).
 - **No Builder, no site**: a hut without a Builder takes no site. With "Job assignment" on "Chosen by the player", give
     it a Builder on its **Worker** page.
 - **Demolishing or moving it** needs a [Warehouse](warehouse.md) in service: the Builder carries what they take down

@@ -2,11 +2,11 @@
 type: guide
 id: installation
 name: Installation
-aliases: [install, setup, download, requirements, fabric, server setup, config, world options]
+aliases: [install, setup, download, requirements, fabric, server setup, config, world options, in-game wiki, about oppidum, options]
 category: General
 status: available
-summary: How to install Oppidum for singleplayer or on a server, and the options each world can change.
-source_commit: e21def0
+summary: How to install Oppidum for singleplayer or on a server, the options of each world, the in-game wiki and the game's Oppidum options.
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -74,6 +74,35 @@ Close the world or stop the server before you edit it: the file is read when the
 - `vanilla_villages`: `true` to let Minecraft's own villages generate in new chunks. `false` by default.
 - `vanilla_villagers`: `true` to let new Minecraft villagers appear. `false` by default.
 - `vanilla_wandering_trader`: `true` to let the wandering trader appear. `false` by default.
+
+## In the game
+
+### The in-game wiki
+
+Press **H** to open this wiki without leaving the game, even offline. The key can be changed in Minecraft's Controls,
+Oppidum category ("Open the wiki").
+
+- **Look at a building's block or at an inhabitant** and press H: the wiki opens at the page of the building, or of the
+    inhabitant's job. Otherwise, it opens at the list of guides.
+- **Guides**, **Buildings** and **Jobs** list the pages, and the search looks through the whole wiki.
+- Links lead from page to page, and **← Back** returns to the previous one. H or Escape closes the wiki.
+
+The pages are the same as on the website, in English, as they were when your version of the mod came out.
+
+### About Oppidum
+
+The "About Oppidum" window shows the version you have, the server's in multiplayer, and what is new in it, with links to
+the Discord server, GitHub, the bug reports and the wiki. Open it from *Options > Oppidum*, or with `/oppidum info`.
+
+A message in the chat links to it the first time you play, then once after each update of the mod.
+
+### Options
+
+*Options > Oppidum* holds your own options, the same in every world:
+
+- **Inhabitant Icons**: the icons above the inhabitants' heads. "All" (default), "Problems Only" or "None". See
+    [Inhabitants](inhabitants.md).
+- **Discord status**: off by default (see "Good to know").
 
 ## Updating
 

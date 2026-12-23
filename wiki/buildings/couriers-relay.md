@@ -9,7 +9,7 @@ max_level: 5
 jobs: [courier]
 unlock: A finished Builder's Hut and a finished Warehouse in the village.
 summary: The home of the Couriers, who carry everything between the Warehouse and the other buildings.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -60,7 +60,7 @@ materials.
 - **Slots per Courier**: the most a Courier can carry. Their Strength sets their own number of slots, from 2 to 9;
     the relay's level caps it.
 
-The relay has no chests: no **Storage** nor **Stock** page.
+The relay has no chests: no **Storage** page.
 
 ## Production
 
@@ -96,11 +96,13 @@ The **Wax Tablet** shows the same page, from anywhere.
 1. **Construction sites**: the materials and scaffolding of each [Builder](../jobs/builder.md)'s site.
 2. **Food**: 3 healthy foods per inhabitant, for the [Town Hall](town-hall.md)'s reserve until a
     [Refectory](refectory.md) serves meals, then for the Refectories and [Taverns](tavern.md).
-3. **Supplies**: what each job needs to work: a missing tool, saplings, seeds, fuel, mine supplies…
-4. **Stock**: the minimum stock of each building, set on its **Stock** page.
-5. **Equipment**: armor for the guards and pieces of job outfits, when a Warehouse has some.
+3. **Supplies**: what each job needs to work: a missing tool, saplings, seeds, fuel, mine supplies, Bottles o'
+    Enchanting…
+4. **Stock**: the minimum stock of each building, set on its **Storage** page.
+5. **Equipment**: armor for the guards and pieces of job outfits, and empty glass bottles for the workers who have
+    experience to put in them, when a Warehouse has some.
 
-The rules shared by all buildings, such as the **Stock** page, are in
+The rules shared by all buildings, such as the **Storage** page, are in
 [Deliveries and stock](../guides/deliveries-and-stock.md).
 
 ## Good to know
@@ -108,7 +110,7 @@ The rules shared by all buildings, such as the **Stock** page, are in
 - **No Warehouse, no Couriers**: without a [Warehouse](warehouse.md) in service, the Couriers wait at the relay.
 - **Cheapest or most valuable**: when a building asks for any axe or any pickaxe, Couriers bring the cheapest one by
     default. "Brought first", on the **Settings** page of the [Town Hall](town-hall.md), changes it.
-- **Nobody asks in the chat**: workers never complain in the chat about a missing tool or material. Look at the
-    **Deliveries** page.
+- **Nobody asks in the chat**: workers do not complain in the chat about a missing tool or material, except the
+    [Builder](../jobs/builder.md) when only scaffolding can unblock them. Look at the **Deliveries** page.
 - **A building under works** asks for nothing and is not emptied, except the [Builder's Hut](builders-hut.md) and a
     Warehouse being demolished or moved.

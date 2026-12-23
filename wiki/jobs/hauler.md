@@ -7,7 +7,7 @@ category: Industry
 status: available
 building: mine
 summary: The Mine's second job, from level 3. Parks the minecarts at the foot of the shaft, brings the Miners' material down and their extraction up.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -28,7 +28,8 @@ By day, in this order:
 3. **Parking and laying the track**: one minecart per main gallery of the working floor, parked on a rail in a corner
     of the shaft, then a rail along the middle of each main gallery, up to the front.
 4. **Bringing the material down**: logs, fences, lanterns, torches and cobblestone the Miners are missing, into the
-    minecarts.
+    minecarts, and the empty glass bottles the Miners fill there with their experience: see
+    [Inhabitants](../guides/inhabitants.md).
 5. **Bringing the minecarts up**: when one is half full of what the Miners extracted, and one last time before night,
     the fullest first, as many trips as it takes.
 

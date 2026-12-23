@@ -9,7 +9,7 @@ max_level: 5
 jobs: [quarryman]
 unlock: A finished Builder's Hut in the village.
 summary: Its Quarryman flattens an extraction zone you draw near the Quarry, layer by layer, and brings back the stone, dirt and ores.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -88,10 +88,9 @@ flatten, and the most common kinds. In red (✘), the blocks the Quarry's tools 
 
 ### What it makes
 
-Only what the zone holds: stone, dirt, sand, gravel, ores depending on the pickaxe, the wood of trees… Cobblestone,
-dirt, gravel, sand, andesite, diorite, granite, cobbled deepslate, flint, coal, raw iron and raw copper are listed on the
-**Stock** page from the start. Everything goes to the [Warehouse](warehouse.md) with the
-[Couriers](../jobs/courier.md), beyond that minimum stock.
+Only what the zone holds: stone, dirt, sand, gravel, ores depending on the pickaxe, the wood of trees… Everything goes
+to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum stock set on the
+**Storage** page.
 
 ## Good to know
 

@@ -9,7 +9,7 @@ max_level: 5
 jobs: []
 unlock: A finished Builder's Hut in the village.
 summary: The village's shared storage. Couriers store there what buildings make and bring from there what they need.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -65,13 +65,16 @@ You can of course put anything in it yourself. It is the place to bring what the
 
 ### Storage page
 
-The **Storage** page of its window shows its content, read-only: slots used out of the total, with a red bar when it
-is full, and a search and sort. The Warehouse has no **Stock** page: everything starts from it.
+The **Storage** page of its window shows its content: slots used out of the total, with a red bar when it is full, and a
+search and sort. Click an item, then **Show chests**, to see which chests hold it. The Warehouse has no minimum stock to
+set, unlike the other buildings: everything starts from it. See
+[Deliveries and stock](../guides/deliveries-and-stock.md).
 
 ### How Couriers store
 
 - A Courier first fills a chest that already holds the same kind of item and still has room, otherwise the first chest
-    with room. Variants go together: a worn or enchanted pickaxe with the other pickaxes.
+    with room. Variants go together: a worn or enchanted pickaxe with the other pickaxes, and all the enchanted books in
+    the same place.
 - With nothing to deliver or collect, Couriers tidy up: they gather each kind of item in the chest that holds the most
     of it.
 - When there is no room left, a Courier says so ("The warehouse is full: I can't put anything away…") at most every 5 minutes, then

@@ -8,15 +8,15 @@ status: available
 max_level: 5
 jobs: [blacksmith]
 unlock: A finished Builder's Hut in the village.
-summary: The village's smithy. Its Blacksmith makes tools, swords, armor, shields and ironwork at the anvil, only what the village is missing.
-source_commit: e21def0
+summary: The village's smithy. Its Blacksmith makes the tools, swords, armor, shields and ironwork the village is missing, and enchants some with books.
+source_commit: a076ca4
 ---
 
 ## Overview
 
 The Forge works metal. Its worker, the [Blacksmith](../jobs/blacksmith.md), makes at the anvil the tools, swords, armor
 and shields of the inhabitants, the ironwork of the buildings and the anvil itself. Wooden tools and swords come from
-the [Sawmill](sawmill.md).
+the [Sawmill](sawmill.md). The Blacksmith also fuses enchanted books onto some of the pieces they forge.
 
 It only makes what the village is missing. How workshops work: [Workshops](../guides/workshops.md).
 
@@ -75,7 +75,7 @@ The blast furnaces, smithing tables, grindstones and cauldrons of its plans are 
     what its workshops can make: the cheapest by default, never gold if there is another choice. A stone pickaxe, when
     the village has no [Sawmill](sawmill.md) at work.
 3. **Armor for the guards** of the [Watchtowers](watchtower.md), when the Forge knows a piece the tower's level allows.
-4. Its own stock to keep, set on its **Stock** page. Nothing is listed from the start.
+4. Its own stock to keep, set on its **Storage** page: add the pieces you want with "Add held item".
 
 A piece made for a building is delivered straight from the Forge by a [Courier](../jobs/courier.md).
 
@@ -84,6 +84,29 @@ A piece made for a building is delivered straight from the Forge by a [Courier](
 - Ingots and nuggets from the [Smeltery](smeltery.md), and planks, sticks and chests from the [Sawmill](sawmill.md),
     carried straight to the Forge.
 - Diamonds, leather, cobblestone and torches, from the [Warehouse](warehouse.md).
+
+### Enchanted books
+
+The [Blacksmith](../jobs/blacksmith.md) fuses an enchanted book onto a piece they have just forged, at an anvil, at the
+same price in levels as for a player. The page of the job gives the rules. What the Forge does for it:
+
+- **Books you bring**: put enchanted books in the Forge's chests, and they stay there until a piece fits.
+- **Books it asks for**: for each piece it forges for a building of level 3 or higher, the Forge asks the
+    [Couriers](../jobs/courier.md) for one enchanted book that fits it, with a single enchantment, if a
+    [Warehouse](warehouse.md) has one. They bring the most powerful. The **Deliveries** page shows it as "Enchanted book
+    (Iron Pickaxe)", for example. The [Enchanter](enchanter.md) makes such books.
+- **Bottles o' Enchanting**: the Forge asks for those the Blacksmith needs to reach the price of its most expensive
+    book. They come from the village's other workers: see [Inhabitants](../guides/inhabitants.md).
+
+The Forge never waits for a book, a bottle or a level: without them, the piece leaves as it is, and a book that arrives
+late waits for the next piece.
+
+### Worn anvils
+
+Forging never wears an anvil, but each fusion has a 12% chance to wear it, as for a player: chipped, then damaged, then
+broken. A chipped or damaged anvil still works, and the Forge stays in good shape. A broken one puts the Forge in "Needs
+repair": start the repair, and the [Builder](../jobs/builder.md) places a new anvil. Meanwhile, the Blacksmith uses
+another anvil of the Forge. Without any anvil left, they forge at the Forge's block, without fusing books.
 
 ### Mage Staff
 

@@ -7,7 +7,7 @@ category: Building
 status: available
 building: builders-hut
 summary: The Builder's Hut's worker. Clears the ground and places every block of the village's buildings, then repairs, upgrades, demolishes and moves them.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -37,10 +37,13 @@ They work by day, and look for their site every 5 seconds. When they start a sit
 
 They use Minecraft's scaffolding, like a player. When a block is out of reach, they build a column of scaffolding next
 to it, climb it and work from the top. Columns stay until the end of the site, then they take them down from top to
-bottom.
+bottom, which takes an axe. A column that stands on a block to clear is taken down first, and so are those of a
+cancelled site, before the next site.
 
-Without scaffolding, they work on blocks up to 8 blocks away, then up to 16 if they can see the block. It is slower,
-but the site goes on.
+Without scaffolding, they work on blocks up to 8 blocks away, then walk to a spot from where they see the block within
+16 blocks. It is slower, but the site goes on. If there is no such spot, they come back to the block later; if there is
+still none, they wait at the hut and ask for scaffolding in the chat, every 5 minutes ("I need scaffolding to reach the
+block at …"). Bring some, or place or break the block yourself.
 
 ### Safety
 

@@ -2,20 +2,20 @@
 type: building
 id: farm
 name: Farm
-aliases: [barn, fields, field, crops, wheat, dovecote, irrigation basin, manured soil, pigeon manure]
+aliases: [barn, fields, field, crops, wheat, pumpkins, sweet berries, dovecote, irrigation basin, manured soil, pigeon manure]
 category: Agriculture
 status: available
 max_level: 5
 jobs: [farmer]
 unlock: A finished Builder's Hut in the village.
 summary: A barn with up to three fields around it, each with the crop you choose. Its Farmer tills, plants, harvests and replants.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
 
-The Farm grows the village's wheat, carrots, potatoes and beetroots. Its building, the barn, gets up to three
-**fields** around it, built one by one from its window, each with the crop you choose. Its worker, the
+The Farm grows the village's wheat, carrots, potatoes, beetroots, pumpkins and sweet berries. Its building, the barn,
+gets up to three **fields** around it, built one by one from its window, each with the crop you choose. Its worker, the
 [Farmer](../jobs/farmer.md), tills, plants, harvests and replants.
 
 A Farm is one of the conditions of the Village rank. See [Village and ranks](../guides/village-and-ranks.md).
@@ -68,19 +68,32 @@ The **Fields** page shows the three sides of the barn, seen from its door: "On t
 - **Build a field**: on a free side, once the Farm is finished and not under works. The field is a construction site
     like any other: the [Builder](../jobs/builder.md) builds it, with its materials. Fields are not in the building
     catalog: they are only built from here.
-- **Crop**: each click goes to the next one: none, wheat, carrots, potatoes, beetroots. A new field has none. Without a
-    crop, the Farmer only harvests what ripens there. A new crop replaces the old one at its next harvest.
+- **Crop**: each click goes to the next one: none, wheat, carrots, potatoes, beetroots, pumpkins, sweet berries. A new
+    field has none. Without a crop, the Farmer only harvests what ripens there. A new crop replaces the old one at its
+    next harvest.
 - **Upgrade** and **Demolish the field**: also from here only.
 
 A field is 9 × 9 blocks of soil with water in the middle, fenced, with a gate facing the barn: 80 plots. The barn
 itself has none.
 
+### Pumpkins and sweet berries
+
+These two grow differently: in 4 rows of 7 plants, 28 in all, with paths between the rows, and the plants stay in place
+after a harvest.
+
+- **Pumpkins** grow on the path, next to their stem. The Farmer picks them and leaves the stem.
+- **Sweet berries** are picked from the bush, 2 or 3 at a time. The bushes grow on the bare soil, without tilling, and
+    inhabitants never walk through them.
+- **The first ones come from you**: the Farm needs 28 pumpkin seeds or 28 sweet berries for a whole field. Put them in
+    the [Warehouse](warehouse.md) or in the Farm's chests. A pumpkin gives 4 seeds at a crafting table; the Farmer never
+    does it for you.
+
 ### What each field level adds
 
 - **Level 2, Irrigation Basin**: a stone basin replaces the water source in the middle. The field's crops grow 1.5
     times faster.
-- **Level 3, Manured Soil**: the field's soil becomes Manured Soil. Each time the Farmer harvests a plot, they get one
-    more harvest. The soil changes under the crops, which drop; the Farmer replants.
+- **Level 3, Manured Soil**: the field's soil becomes Manured Soil. Each time the Farmer harvests a plant, they get one
+    more crop, pumpkins and sweet berries included. The soil changes under the crops, which drop; the Farmer replants.
 - **Level 4, Dovecote**: a dovecote in the corner opposite the gate. The Farmer feeds it seeds and it yields Pigeon
     Manure. With 40, the Farmer manures the field, which grows twice as fast for 10 minutes.
 - **Level 5, walled garden**: stone walls replace the fence, and the field replants itself. The Farmer only harvests,
@@ -88,9 +101,10 @@ itself has none.
 
 ### What it makes
 
-Wheat and wheat seeds, carrots, potatoes (and poisonous potatoes), beetroots and beetroot seeds. The harvest goes to
-the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum stock set on the **Stock**
-page. Wheat feeds the [Bakery](bakery.md); the rest feeds the village.
+Wheat and wheat seeds, carrots, potatoes (and poisonous potatoes), beetroots and beetroot seeds, pumpkins and sweet
+berries. The harvest goes to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum
+stock set on the **Storage** page. Wheat, pumpkins and sweet berries feed the [Bakery](bakery.md); the rest feeds the
+village.
 
 ### Settings
 

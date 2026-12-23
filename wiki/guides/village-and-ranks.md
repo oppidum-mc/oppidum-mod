@@ -6,7 +6,7 @@ aliases: [founding, found a village, ruler, rank, ranks, charter, census, bonuse
 category: General
 status: available
 summary: How to found a village, how far its zone reaches, how its population grows, and the five ranks with their conditions and bonuses.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -80,7 +80,7 @@ Every second, a village that meets all the conditions of the next rank rises to 
 | Village | 5 | 6 | Level 2 | A [Farm](../buildings/farm.md) and an [Infirmary](../buildings/infirmary.md) |
 | Market Town | 20 | 12, 3 of them at level 3 or higher | Level 3 | A [Market](../buildings/market.md) |
 | Town | 40 | 25, 6 of them at level 3 or higher | Level 4 | 4 [Wall and Gate](../buildings/wall-and-gate.md), one gate per side, and 3 [Watchtowers](../buildings/watchtower.md) |
-| City | 80 | 40, 10 of them at level 4 or higher | Level 5 | A [School](../buildings/school.md), a [Library](../buildings/library.md) and the [Barracks](../buildings/barracks.md) |
+| City | 80 | 40, 10 of them at level 4 or higher | Level 5 | A [School](../buildings/school.md) and a [Library](../buildings/library.md) |
 
 - **Own conditions add up**: each rank also needs those of the ranks before it.
 - **Inhabitants**: all of them, children included.
@@ -88,7 +88,6 @@ Every second, a village that meets all the conditions of the next rank rises to 
     construction sites, demolitions, the Town Hall, the Farm's fields, the Wall and Gate sections and the roads. The level
     counted is the one reached: during an upgrade, the level before.
 - **One gate per side**: see the [Wall and Gate](../buildings/wall-and-gate.md).
-- **City**: the Barracks are not available yet, so no village can reach the City rank for now.
 - **Sickness**: once the village first reaches the Village rank, its inhabitants can fall sick, for good. See
     [Inhabitants](inhabitants.md).
 

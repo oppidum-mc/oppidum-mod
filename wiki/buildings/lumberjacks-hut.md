@@ -9,7 +9,7 @@ max_level: 5
 jobs: [lumberjack]
 unlock: A finished Builder's Hut in the village.
 summary: Its Lumberjack fells the trees of a felling zone you draw, picks up what falls and replants saplings.
-source_commit: e21def0
+source_commit: a076ca4
 ---
 
 ## Overview
@@ -87,14 +87,17 @@ On the **Settings** page:
 
 ### What it makes
 
-Logs and saplings of the eight species (propagules for mangrove), sticks and apples, all listed on the **Stock** page
-from the start. The wood goes to the [Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond that
-minimum stock. The [Sawmill](sawmill.md) turns it into planks and wooden pieces.
+Logs and saplings of the eight species (propagules for mangrove), sticks and apples. They go to the
+[Warehouse](warehouse.md) with the [Couriers](../jobs/courier.md), beyond the minimum stock set on the **Storage** page.
+The [Sawmill](sawmill.md) turns the wood into planks and wooden pieces, and the apples go into the Fruit Tarts of the
+[Bakery](bakery.md).
 
 ## Good to know
 
 - **No zone**: the [Lumberjack](../jobs/lumberjack.md) says so every 10 minutes ("I have no felling zone: draw it from my hut…").
 - **Bamboo and Nether wood**: the Lumberjack does not gather bamboo, crimson stems or warped stems.
-- **Scaffolding**: the hut keeps up to 64 scaffolding, and asks for them only when a [Warehouse](warehouse.md) has
-    some.
+- **Scaffolding**: with some, the [Lumberjack](../jobs/lumberjack.md) climbs the tall trees. The hut keeps up to 64, and
+    asks for them only when a [Warehouse](warehouse.md) has some. No building makes it: craft it yourself.
+- **Demolishing the hut**: the [Builder](../jobs/builder.md) also takes down the scaffolding the Lumberjack left
+    standing in a tree.
 - **After an upgrade**, you can draw a larger zone.
