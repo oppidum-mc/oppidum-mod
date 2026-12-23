@@ -1,9 +1,9 @@
 # Oppidum
 
-A Minecraft mod for **Fabric 1.21.1** about realistic medieval villages, built for multiplayer.
+A Minecraft mod for **Fabric 1.21.1** where villages live on their own, built for multiplayer.
 
-Found your own village or join an existing one. Its inhabitants live and work on their own: they take up trades,
-raise buildings from plans, and the village grows level by level.
+Found your own village or join an existing one. Its inhabitants take up trades, raise buildings from plans, and make the
+village grow level by level.
 
 > Oppidum is in development. No public release yet.
 

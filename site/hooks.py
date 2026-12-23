@@ -123,7 +123,7 @@ def on_files(files, config):
     lines = [
         "# Oppidum Wiki",
         "",
-        "The documentation of **Oppidum**, a Minecraft mod (Fabric 1.21.1) about realistic medieval villages.",
+        "The documentation of **Oppidum**, a Minecraft mod (Fabric 1.21.1) where villages live on their own.",
         "",
         "The wiki is being written. News, questions and help are on the Discord server.",
         "",
