@@ -2,7 +2,7 @@
 type: guide
 id: inhabitants
 name: Inhabitants
-aliases: [inhabitant, villagers, statistics, stats, hunger, food, sleep, couples, births, sickness, fever, flux, infected wound, sweating sickness, inventory, outfit]
+aliases: [inhabitant, villagers, statistics, stats, hunger, food, sleep, couples, births, sickness, fever, flux, infected wound, sweating sickness, inventory, outfit, experience, xp, bottle o' enchanting]
 category: General
 status: available
 summary: Who the inhabitants are, their eight statistics, and how they eat, sleep, form couples, raise children, fall sick and carry things.
@@ -50,6 +50,20 @@ Each task that earns mastery also trains the two statistics of the job: one poin
 for the second, more with a high Intelligence. Guards train five times faster. Each new point costs more than the last,
 and a statistic never goes beyond its innate value + 25, nor beyond 100. The job pages give the statistics each job
 trains; mastery itself is explained in [Jobs and mastery](jobs-and-mastery.md).
+
+## Experience
+
+Apart from mastery, inhabitants earn experience points from what would give some to a player, directly and without orbs:
+ores they mine, what they take out of a furnace, fish they catch, animals they breed, monsters a guard kills. They hold
+up to 100 points, shown on the **Statistics** page.
+
+- **Filling bottles**: from 50 points, a worker's building asks the [Couriers](../jobs/courier.md) for empty glass
+    bottles, if a [Warehouse](../buildings/warehouse.md) has some. Each time the worker is at the building's chests, they
+    turn them into Bottles o' Enchanting, 7 points each, and the Couriers take those to the Warehouse. So keep glass
+    bottles there.
+- **Spending levels**: the [Enchanter](../jobs/enchanter-job.md) and the [Blacksmith](../jobs/blacksmith.md) never fill
+    bottles. They throw Bottles o' Enchanting at themselves to gain levels, up to level 30, and spend them on their work.
+- **Death**: all the experience of an inhabitant drops as orbs.
 
 ## Food
 

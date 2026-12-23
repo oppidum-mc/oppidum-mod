@@ -33,7 +33,7 @@ Fields of every page:
 |---|---|
 | `type` | `building`, `job` or `guide` |
 | `id` | The page's identifier, unique in the whole wiki: its `name` in lowercase, without apostrophes, with `-` for spaces (`Builder's Hut` gives `builders-hut`). Never changes once published |
-| `name` | The English name, exactly as the game shows it. For a guide, its title |
+| `name` | The English name, exactly as the game shows it. For a guide, its title. If a job has the same name as its building, the job's page adds `(job)`: `Enchanter (job)`, with the id `enchanter-job` |
 | `aliases` | Other words players may search for, in lowercase. An alias belongs to one page only, and is never the `id` or the `name` of another page |
 | `category` | For a building, its category in the game's building catalog: `Building`, `Agriculture`, `Industry`, `Military` or `Miscellaneous`. For a job, the category of its building. For a guide, `General` |
 | `status` | `available`, or `coming-soon` for what the game shows as "coming soon" |
