@@ -7,7 +7,7 @@ category: Military
 status: available
 building: watchtower
 summary: The Watchtower's guard who casts spells with a Mage Staff, at level 5. Heals and protects the village's fighters, and strikes monsters from the top.
-source_commit: e21def0
+source_commit: d195022
 ---
 
 ## Overview
@@ -86,6 +86,9 @@ their own mastery, "Mage", which also teaches new spells: level 1 at 50 points, 
     Stick |     -      |      -
     ```
 
+- **Remedy**: 1 at most, from the tower's chests, once the [Swordsman](swordsman.md) has theirs: Bandage, Honey Salve or
+    Master's Balm, made at the [Infirmary](../buildings/infirmary.md). They do without if there is none.
+
 ## Equipment
 
 The Mage has no outfit and wears no armor.
@@ -94,5 +97,6 @@ The Mage has no outfit and wears no armor.
 
 - **Without a staff**: as long as there is no Mage Staff on them or in the tower's chests, the Mage takes a sword and
     fights like a [Swordsman](swordsman.md), and keeps their armor. They ask the [Couriers](courier.md) for a staff.
-- **Wounded**: they stay at their post and heal there.
+- **Wounded**: they stay at their post and heal there. Below half their health, they take the remedy they carry: see the
+    [Watchtower](../buildings/watchtower.md).
 - **Statistics**: the job trains Mana, and half as much Intelligence, five times more than a worker's tasks do.

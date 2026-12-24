@@ -6,7 +6,7 @@ aliases: [deliveries, requests, stock page, storage page, minimum stock, pickup,
 category: General
 status: available
 summary: How the village's goods move between its buildings, what each building keeps, and how to use the Storage page.
-source_commit: a076ca4
+source_commit: d195022
 ---
 
 ## Overview
@@ -64,6 +64,9 @@ sets what the building keeps on site.
 The **minimum stock** is what the building keeps on site, **0 by default**: everything else goes to the Warehouse.
 Couriers never take anything below it, and if some is missing, they bring it from the Warehouse. Every building with
 storage has one, except the [Warehouse](../buildings/warehouse.md), where everything starts from.
+
+The remedies of the [Infirmary](../buildings/infirmary.md) are the one exception to the 0: it keeps some from the start,
+as many as its level allows. You can lower that number, not raise it.
 
 - **Set it**: select an item, then change **To keep** with − and +, by 1, or by 16 with Shift, or type a number and
     press Enter. 0 stops keeping the item.

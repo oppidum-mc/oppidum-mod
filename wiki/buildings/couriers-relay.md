@@ -9,7 +9,7 @@ max_level: 5
 jobs: [courier]
 unlock: A finished Builder's Hut and a finished Warehouse in the village.
 summary: The home of the Couriers, who carry everything between the Warehouse and the other buildings.
-source_commit: a076ca4
+source_commit: d195022
 ---
 
 ## Overview
@@ -99,8 +99,8 @@ The **Wax Tablet** shows the same page, from anywhere.
 3. **Supplies**: what each job needs to work: a missing tool, saplings, seeds, fuel, mine supplies, Bottles o'
     Enchanting…
 4. **Stock**: the minimum stock of each building, set on its **Storage** page.
-5. **Equipment**: armor for the guards and pieces of job outfits, and empty glass bottles for the workers who have
-    experience to put in them, when a Warehouse has some.
+5. **Equipment**: armor and remedies for the guards, pieces of job outfits, and empty glass bottles for the workers
+    who have experience to put in them, when a Warehouse has some.
 
 The rules shared by all buildings, such as the **Storage** page, are in
 [Deliveries and stock](../guides/deliveries-and-stock.md).

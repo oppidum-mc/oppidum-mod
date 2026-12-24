@@ -6,7 +6,7 @@ aliases: [workshop, crafting, craftsman, artisan, recipes, recipe discovery, fam
 category: General
 status: available
 summary: How workshops decide what to make, how their craftsmen work out new recipes, how they choose their fuel, and the quality of the pieces they make.
-source_commit: a076ca4
+source_commit: d195022
 ---
 
 ## Overview
@@ -14,8 +14,9 @@ source_commit: a076ca4
 Workshops are the buildings whose worker makes things: the [Sawmill](../buildings/sawmill.md), the
 [Stonemason's Workshop](../buildings/stonemasons-workshop.md), the [Bakery](../buildings/bakery.md), the
 [Refectory](../buildings/refectory.md), the [Smeltery](../buildings/smeltery.md), the [Forge](../buildings/forge.md) and
-the [Compost Yard](../buildings/compost-yard.md). Each one works its own material, and an item is only ever made by one
-kind of workshop: doors come from the Sawmill only.
+the [Compost Yard](../buildings/compost-yard.md). The [Infirmary](../buildings/infirmary.md) is one too: its
+[Nurse](../jobs/nurse.md) makes remedies between two rounds of the patients. Each one works its own material, and an
+item is only ever made by one kind of workshop: doors come from the Sawmill only.
 
 They all follow the same rules, given here. What each one makes is on its own page.
 
@@ -28,7 +29,8 @@ order of urgency:
 1. the **construction sites** of the [Builder's Huts](../buildings/builders-hut.md);
 2. the **supplies** of the jobs, such as the Mine's slabs, ladders and fences;
 3. the **minimum stock** of the other buildings, set on their **Storage** page;
-4. its **own stock to keep**, on its own **Storage** page.
+4. its **own stock to keep**, on its own **Storage** page. The Infirmary's is set from the start, and it only makes
+    remedies the village has the ingredients for.
 
 It also makes the tools, weapons and armor that equip a worker, and the ingredients other workshops ask for. What two
 workshops of the same kind already have counts too: two Sawmills do not make the same thing twice.
@@ -70,7 +72,8 @@ building. The basic families are known from the start; the master craftsman work
 
 **Every 64 pieces** made since the last discovery, intermediate pieces included, the next family unlocked and not yet
 known is worked out, and every member is told ("... has worked out a new recipe, ...: the bakery can now make it."). At
-the [Forge](../buildings/forge.md), it takes 16 pieces.
+the [Forge](../buildings/forge.md), it takes 16 pieces. The [Infirmary](../buildings/infirmary.md) has nothing to work
+out: it knows all the remedies of its level.
 
 - **The knowledge belongs to the village**, job by job: it stays if the craftsman changes job or disappears.
 - **Treatises** from the [Library](../buildings/library.md) each add a quarter of the way to the next family: 16 pieces,
@@ -146,7 +149,7 @@ Masterpieces.
 
 ## Extra pieces
 
-At the Sawmill, the Stonemason's Workshop, the Bakery, the Refectory, the Smeltery, the Forge and the Compost Yard, each
-item made at the worker's station has a chance of one extra piece: from 0% to 20% depending on the worker's Dexterity.
-Never for an item that does not stack (soup, tool, weapon, armor), and not for what cooks in a furnace, smoker or blast
-furnace. A full outfit adds 10% more for the Sawyer, the Stonemason and the Baker.
+At the Sawmill, the Stonemason's Workshop, the Bakery, the Refectory, the Smeltery, the Forge, the Compost Yard and the
+Infirmary, each item made at the worker's station has a chance of one extra piece: from 0% to 20% depending on the
+worker's Dexterity. Never for an item that does not stack (soup, tool, weapon, armor), and not for what cooks in a
+furnace, smoker or blast furnace. A full outfit adds 10% more for the Sawyer, the Stonemason and the Baker.

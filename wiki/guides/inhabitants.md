@@ -6,7 +6,7 @@ aliases: [inhabitant, villagers, statistics, stats, hunger, food, sleep, couples
 category: General
 status: available
 summary: Who the inhabitants are, their eight statistics, and how they eat, sleep, form couples, raise children, fall sick and carry things.
-source_commit: a076ca4
+source_commit: d195022
 ---
 
 ## Overview
@@ -152,7 +152,8 @@ deadly, and an inhabitant has only one at a time.
 - **Bedridden**: a sick inhabitant stops working, walks slowly to a bed and lies down, day and night: first a free bed
     of the nearest open [Infirmary](../buildings/infirmary.md), otherwise their own bed at home. They still get up to
     eat.
-- **Healing**: 2 game days at home; faster in the Infirmary, where the [Nurse](../jobs/nurse.md) looks after them.
+- **Healing**: 2 game days at home; faster in the Infirmary, where the [Nurse](../jobs/nurse.md) looks after them. The
+    remedy for their sickness, given by the Nurse, makes the rest of the healing a quarter shorter.
 - **Sweating sickness**: only one epidemic at a time. A patient is contagious, except lying in their Infirmary bed.
     Once healed, they are immune to it for 3 game days.
 - Each inhabitant says when they fall sick and why, and when they are well again. Their **Situation** page shows their
