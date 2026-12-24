@@ -6,8 +6,8 @@ aliases: [doctor, healer, medic, physician]
 category: Building
 status: available
 building: infirmary
-summary: The Infirmary's worker. Goes from bed to bed caring for the sick, and their Intelligence shortens the healing.
-source_commit: e21def0
+summary: The Infirmary's worker. Goes from bed to bed caring for the sick, gives them remedies and makes more between two rounds.
+source_commit: d195022
 ---
 
 ## Overview
@@ -23,24 +23,35 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
 - **The round**: by day, they go from one patient in bed to the next, in the order of the beds, then start again from
     the first. At the bedside, they turn to the patient, make a gesture of care, stay for 5 seconds (less with a better
     work speed), then go on.
-- **Without patients**: they put away in the Infirmary's chests what they picked up, then wait near the block and
+- **The remedy**: if the patient has not had the remedy for their sickness yet and the Infirmary has one, the Nurse takes
+    it from the chest first, holds it during the care and gives it at the end. Otherwise they care for the patient
+    without it, and look again at the next visit.
+- **Making remedies**: patients come first. After each full round of the beds, they make remedies for 30 seconds, at the
+    Infirmary's block. Without patients, they go on until one arrives. An interrupted piece is finished later.
+- **With nothing else to do**: they put away in the Infirmary's chests what they picked up, then wait near the block and
     check the beds every 2 seconds.
 - **At night**, they sleep.
 
 ### Healing
 
-The round itself does not change the healing. What counts is the Nurse's **Intelligence**: during their working hours,
-the healing time of the Infirmary's level is multiplied by ×1.2 at Intelligence 1, ×1 around 50, down to ×0.8 at
-Intelligence 100.
+The number of visits does not change the healing. Two things do:
+
+- **The remedy**, once per sickness: the rest of the healing is a quarter shorter.
+- **The Nurse's Intelligence**: during their working hours, the healing time of the Infirmary's level is multiplied by
+    ×1.2 at Intelligence 1, ×1 around 50, down to ×0.8 at Intelligence 100.
 
 ### Mastery
 
-Each round at a bedside earns one point of mastery. [Jobs and mastery](../guides/jobs-and-mastery.md) gives the points
-needed for each level and what they bring.
+Each visit to a bedside and each remedy made earns one point of mastery.
+[Jobs and mastery](../guides/jobs-and-mastery.md) gives the points needed for each level and what they bring.
 
 ## Tools and supplies
 
-None.
+No tool.
+
+- **Ingredients of the remedies**: white wool, honey bottles, sweet berries, glass bottles, charcoal, bowls, beetroots,
+    dandelions and eggs, depending on the Infirmary's level. The [Couriers](courier.md) bring what the village has. The
+    [Infirmary](../buildings/infirmary.md) page gives the recipes, and what you must supply yourself.
 
 ## Equipment
 

@@ -7,7 +7,7 @@ category: Military
 status: available
 building: watchtower
 summary: The Watchtower's guard who shoots with a bow, from level 3. Stays at the top and shoots monsters up to 32 blocks away.
-source_commit: e21def0
+source_commit: d195022
 ---
 
 ## Overview
@@ -36,7 +36,8 @@ building is finished. With "Chosen by the player", you pick who takes them on th
 - **Never through a friend**: they never shoot if an inhabitant or a player is in the way.
 - **No clear shot**: they move to the nearest window from which they would have one. With no monster for 5 seconds,
     they go back to their post.
-- **Wounded**: they stay at their post and heal there.
+- **Wounded**: they stay at their post and heal there. Below half their health, they take the remedy they carry: see the
+    [Watchtower](../buildings/watchtower.md).
 
 ### Without a bow
 
@@ -54,6 +55,8 @@ Each monster killed earns one point of mastery. The Archer and the [Swordsman](s
 - **Bow**: needed, in their weapon slot, which only takes a bow for this post. Put one in the tower's chests or in a
     [Warehouse](../buildings/warehouse.md).
 - **Arrows**: they keep 64, refill from the tower's chests, and the [Couriers](courier.md) bring more.
+- **Remedy**: 1 at most, from the tower's chests, once the [Swordsman](swordsman.md) has theirs: Bandage, Honey Salve or
+    Master's Balm, made at the [Infirmary](../buildings/infirmary.md). They do without if there is none.
 
 ## Equipment
 

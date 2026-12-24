@@ -7,7 +7,7 @@ category: Military
 status: available
 building: watchtower
 summary: The Watchtower's guard who fights with a sword and a shield. Keeps watch from the top, goes down to fight monsters, then climbs back.
-source_commit: e21def0
+source_commit: d195022
 ---
 
 ## Overview
@@ -39,6 +39,8 @@ building is finished. With "Chosen by the player", you pick who takes them on th
 - **Never against too many**: they do not attack a group of more than 3 monsters, plus one per 5 points of armor they
     wear (4 in leather, 6 in iron, 7 in diamond), plus as many for each other Swordsman or player already fighting
     there. Once fighting, they accept one more. Beyond that, they go back up their tower.
+- **Remedies**: they carry up to 2, and take one below half their health, without leaving the fight: see the
+    [Watchtower](../buildings/watchtower.md).
 - **Wounded**: under 40% of their health, they break off and do not go down again until they are back to 80%.
 - **Going back**: wounded or outnumbered, they keep their sword in hand, run, and strike the monster that reaches them.
 
@@ -46,7 +48,8 @@ building is finished. With "Chosen by the player", you pick who takes them on th
 
 You can detach a Swordsman to a [Mine](../buildings/mine.md), from the Mine's **Worker** page. They stand at the foot of
 the shaft, day and night, and fight the monsters that come into the Mine, without sounding the alarm. They keep their
-post and their equipment at the tower. "Recall" sends them back.
+post and their equipment at the tower, and go back there for remedies only once they have none left. "Recall" sends them
+back.
 
 ### Mastery
 
@@ -57,6 +60,8 @@ Each monster killed earns one point of mastery. The Swordsman and the [Archer](a
 
 - **Sword**: needed, in their weapon slot, which only takes a sword for this post. The
     [Couriers](courier.md) bring one, and if no Warehouse has a sword, the [Forge](../buildings/forge.md) makes one.
+- **Remedies**: 2 at most, from the tower's chests: Bandage, Honey Salve or Master's Balm, made at the
+    [Infirmary](../buildings/infirmary.md). They do without if there are none.
 
 ## Equipment
 
