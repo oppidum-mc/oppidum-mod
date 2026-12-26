@@ -47,6 +47,9 @@ from your inventory, "Coming soon", or a rule of its own (the [Couriers' Relay](
 Warehouse, the [Watchtower](../buildings/watchtower.md) a limit). The Farm's fields are not in the catalog: they are
 built from the [Farm](../buildings/farm.md).
 
+You can add buildings made by other players to the catalog, or your own:
+see [Your own building plans](your-own-building-plans.md).
+
 ### Placing the outline
 
 Click a building: its ghost appears at your feet, green if it can be placed, red if not. The panel moves it:
