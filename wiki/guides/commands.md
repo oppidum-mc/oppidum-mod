@@ -78,8 +78,8 @@ For example, `/oppidum plan materials oppidum:industry/sawmill_level_1` lists th
 
 ## For creative singleplayer only
 
-These commands create your own building plans. They only work in your own singleplayer world, in Creative mode, even for
-operators.
+These commands create your own building plans: see [Your own building plans](your-own-building-plans.md). They only
+work in your own singleplayer world, in Creative mode, even for operators.
 
 1. `/oppidum plan create`: opens the "New Building Plan" window. Give the plan its name, category and level, then choose
     "Select Area".
