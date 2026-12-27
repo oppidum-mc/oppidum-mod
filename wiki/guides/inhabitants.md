@@ -6,7 +6,7 @@ aliases: [inhabitant, villagers, statistics, stats, hunger, food, sleep, couples
 category: General
 status: available
 summary: Who the inhabitants are, their eight statistics, and how they eat, sleep, form couples, raise children, fall sick and carry things.
-source_commit: d195022
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -44,7 +44,7 @@ No icon: they are wandering about, with nothing to report. The items followed by
     [Courier](../jobs/courier.md);
 - **Map**: no work zone; draw one;
 - **Water bucket**: no water to fish in;
-- **Spawn eggs**: no pair of animals in the pen;
+- **Spawn eggs**: no pen with a species at the [Ranch](../buildings/ranch.md), or no pair of animals in one of them;
 - **Stone**: nothing left to extract.
 
 "Inhabitant Icons", in *Options > Oppidum*, shows all of them (default), only the problems, or none.

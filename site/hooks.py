@@ -11,6 +11,8 @@
 - The pages of site/legal/ (the Discord bot's terms and privacy policy) are added under legal/. They are not wiki
   pages: they stay out of the menu and of wiki-index.json, and the footer links to them
   (site/overrides/partials/copyright.html).
+- The Items page (every item, its recipes, who makes it) is made from site/items/, whose data comes from
+  tools/items_page.py. It is not a wiki page: it stays out of wiki-index.json.
 - wiki-index.json lists every page with its data and the Markdown of its sections, links made absolute, for programs
   such as the Discord bot. The build fails if two pages
   share an id, a name or an alias, since a search could not tell them apart.
@@ -34,6 +36,7 @@ SECTIONS = [("building", "Buildings", "buildings"), ("job", "Jobs", "jobs"), ("g
 CATEGORIES = ["Building", "Agriculture", "Industry", "Military", "Miscellaneous"]
 # A category's name in the menu and on the landing pages, where it differs: "Buildings > Building" would read oddly.
 CATEGORY_LABELS = {"Building": "Village"}
+ITEMS = ["items.json", "icons.webp", "items.js", "items.css"]
 INDEX = "wiki-index.json"
 INDEX_VERSION = 1
 LINK = re.compile(r"\[([^\]]+)\]\(([^)#\s]+\.md)(?:#[^)]*)?\)")
@@ -130,6 +133,8 @@ def on_files(files, config):
         f"[Join our Discord]({discord}){{ .md-button .discord-button }} "
         f"[![Discord members]({_members_badge(discord)})]({discord}){{ .discord-badge }}",
         "",
+        "Looking for a recipe? [Items](items.md) lists every item, and who makes it in the village.",
+        "",
     ]
     for kind, title, _ in SECTIONS:
         if not real[kind]:
@@ -166,6 +171,10 @@ def on_files(files, config):
             nav.append({title: [landing] + [{category: [uri for _, uri, _ in pages]} for category, pages in groups]})
         else:
             nav.append({title: [landing] + [uri for _, uri, _ in sorted(real[kind])]})
+    files.append(File.generated(config, "items.md", content=(SITE / "items" / "page.md").read_text(encoding="utf-8")))
+    for name in ITEMS:
+        files.append(File.generated(config, f"assets/wiki-items/{name}", content=(SITE / "items" / name).read_bytes()))
+    nav.append({"Items": "items.md"})
     config["nav"] = nav
     config["_wiki_icons"] = {}
     index = [_index_entry(config, files, file, meta) for file, meta in index]

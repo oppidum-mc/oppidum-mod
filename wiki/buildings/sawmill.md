@@ -9,7 +9,7 @@ max_level: 5
 jobs: [sawyer]
 unlock: A finished Builder's Hut in the village.
 summary: The village's wood workshop. Its Sawyer turns logs into planks, sticks and every all-wood piece the village is missing.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -51,14 +51,16 @@ Each level keeps the recipes of the levels before it.
 | Level | Saws | Crafting tables | Chests | Barrels | Known | To work out | Best piece quality |
 |---|---|---|---|---|---|---|---|
 | 1 | 2 | 1 | 1 | 1 | Planks, bamboo blocks, sticks, pressure plates, composters, stripped logs, wooden tools and sword | Slabs, stairs, bowls | Common |
-| 2 | 3 | 1 | 2 | 1 | - | Fences, fence gates, ladders | Good Work |
-| 3 | 3 | 2 | 4 | 4 | - | Doors, trapdoors, buttons | Excellent Work |
-| 4 | 3 | 2 | 5 | 5 | - | Chests, barrels, crafting tables, boats, boats with chest | Masterwork |
-| 5 | 3 | 2 | 5 | 5 | - | Wood blocks, stripped wood blocks, signs, chiseled bookshelves, bamboo mosaic pieces | Masterpiece |
+| 2 | 3 | 1 | 2 | 1 | - | Fences, fence gates, ladders, timber framing pieces, ropes | Good Work |
+| 3 | 3 | 2 | 4 | 4 | - | Doors, trapdoors, buttons, shingle roofs, timber-framed daub, great doors, pulleys and winches | Excellent Work |
+| 4 | 3 | 2 | 5 | 5 | - | Chests, barrels, crafting tables, boats, boats with chest, furniture and crates | Masterwork |
+| 5 | 3 | 2 | 5 | 5 | - | Wood blocks, stripped wood blocks, signs, trade signs, chiseled bookshelves, bamboo mosaic pieces | Masterpiece |
 
 - **Saws**: the stonecutters of the building.
 - **Known**: what the Sawmill can make right away.
 - **To work out**: what it learns by working (see "Working out recipes" below).
+- **Timber framing pieces**: beams, ceiling beams, brackets and shutters.
+- **Furniture**: tables, benches, chairs, shelves and window boxes.
 - **Best piece quality**: for the wooden tools and sword it makes.
 
 ## Production
@@ -67,9 +69,14 @@ Each level keeps the recipes of the levels before it.
 
 - Everything Minecraft crafts from wood alone, for all eleven woods: oak, spruce, birch, jungle, acacia, dark oak,
     mangrove, cherry, bamboo, crimson and warped.
-- Not charcoal, and not recipes that mix wood with something else, such as bookshelves, looms, hanging signs or
-    scaffolding.
+- Not charcoal, and not Minecraft's recipes that mix wood with something else, such as bookshelves, looms, hanging signs
+    or scaffolding.
 - A recipe family covers every wood: once doors are known, the Sawmill makes doors of all woods.
+- Most of the mod's wooden [building blocks](../guides/building-blocks.md), in oak, birch, spruce and dark oak: timber
+    framing, shingle roofs, timber-framed daub, great doors and furniture. Some take more than wood, which the
+    [Couriers](../jobs/courier.md) bring: daub from the [Stonemason's Workshop](stonemasons-workshop.md), string for
+    ropes, iron nuggets for pulleys, flowers and dirt for window boxes, flower pots, glass bottles and bread for
+    shelves.
 
 ### What it makes first
 

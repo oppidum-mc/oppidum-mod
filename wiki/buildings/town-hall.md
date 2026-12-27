@@ -9,7 +9,7 @@ max_level: 5
 jobs: []
 unlock: Placing its block founds the village. Its building is ordered from its window, with a finished Builder's Hut.
 summary: The block that founds your village. It holds the village's food reserve and opens the window to manage the whole village.
-source_commit: e21def0
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -54,7 +54,7 @@ repairs are also started from its **Building** page. It can never be demolished 
 | Block only | - | - | - |
 | 1 | 2 | 0 | - |
 | 2 | 5 | 3 | Census page; needed for the Village rank |
-| 3 | 7 | 4 | Needed for the Market Town rank |
+| 3 | 7 | 4 | Activity page; needed for the Market Town rank |
 | 4 | 7 | 4 | Needed for the Town rank |
 | 5 | 10 | 6 | Needed for the City rank |
 
@@ -90,6 +90,8 @@ information in the chat instead.
 - **Reserve**: the reserve's 27 slots and your inventory.
 - **Charter**: the village's rank, its bonuses, and the conditions of the next rank.
 - **Census**: population, jobs, births, arrivals, deaths and departures. From Town Hall level 2.
+- **Activity**: what the whole village has done. From Town Hall level 3. See
+    [Village and ranks](../guides/village-and-ranks.md).
 - **Settings**: the village's settings, and "Dissolve the village".
 
 ### Village settings

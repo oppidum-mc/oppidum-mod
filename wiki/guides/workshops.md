@@ -6,7 +6,7 @@ aliases: [workshop, crafting, craftsman, artisan, recipes, recipe discovery, fam
 category: General
 status: available
 summary: How workshops decide what to make, how their craftsmen work out new recipes, how they choose their fuel, and the quality of the pieces they make.
-source_commit: d195022
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -94,10 +94,11 @@ The **Wax Tablet** shows these pages for the whole village.
 ### Which recipes
 
 Workshops use Minecraft's recipes, and each one makes every Minecraft recipe made only of its material: wood for the
-Sawmill, stone for the Stonemason's Workshop, metal for the Smeltery and the Forge, and so on. The stonecutter's recipe
-comes first when there is one; otherwise the crafting table's. When an item has several recipes, the worker prefers the
-one whose ingredients the workshop or the Warehouses have. At the crafting table, they can use them all to make enough:
-Fruit Tarts with the village's apples, then others with its sweet berries.
+Sawmill, stone for the Stonemason's Workshop, metal for the Smeltery and the Forge, and so on. The Sawmill, the
+Stonemason's Workshop and the Forge also make most of the mod's [building blocks](building-blocks.md). The stonecutter's
+recipe comes first when there is one; otherwise the crafting table's. When an item has several recipes, the worker
+prefers the one whose ingredients the workshop or the Warehouses have. At the crafting table, they can use them all to
+make enough: Fruit Tarts with the village's apples, then others with its sweet berries.
 
 ## Fuel
 

@@ -9,7 +9,7 @@ max_level: 5
 jobs: [blacksmith]
 unlock: A finished Builder's Hut in the village.
 summary: The village's smithy. Its Blacksmith makes the tools, swords, armor, shields and ironwork the village is missing, and enchants some with books.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -34,11 +34,21 @@ It only makes what the village is missing. How workshops work: [Workshops](../gu
 
 2. With the block in your inventory, right-click with the **Building Stick** to open the building catalog and choose
     the Forge.
-3. Place its outline and confirm. The [Builder](../jobs/builder.md) constructs the rest.
+3. Choose one of its four designs with **◀ Variant ▶** (see below), place its outline and confirm. The
+    [Builder](../jobs/builder.md) constructs the rest.
 
 Only level 1 is ordered this way. Higher levels are upgrades, started from the **Building** page of the Forge's window
 (right-click its block). An upgrade needs a [Builder's Hut](builders-hut.md) of at least the level you are upgrading
 to.
+
+### Designs
+
+Four designs, with the same equipment and the same job. A Forge keeps its design at every level.
+
+- **Variant 1**: industrial.
+- **Variant 2**: octagonal.
+- **Variant 3**: an open hall.
+- **Variant 4**: a water mill. The water of its wheel comes with level 5: it needs no river.
 
 ## Workers
 
@@ -59,8 +69,8 @@ Each level keeps the recipes of the levels before it.
 - **To work out**: what the Forge learns by working, one family at a time, in this order. Each one takes only 16
     pieces, against 64 in the other workshops.
 - **Iron items**: buckets, shears, chains, iron bars, lanterns, rails, minecarts and minecarts with chests.
-- **Ironwork**: iron and copper doors and trapdoors, heavy and light weighted pressure plates, lightning rods and
-    cauldrons.
+- **Ironwork**: iron and copper doors and trapdoors, heavy and light weighted pressure plates, lightning rods,
+    cauldrons, lantern brackets, hanging pots and rope hooks.
 - **Best piece quality**: for the tools, weapons, armor, shields, shears and Mage Staffs it makes.
 
 The blast furnaces, smithing tables, grindstones and cauldrons of its plans are decoration: the Forge smelts nothing.
@@ -83,6 +93,7 @@ A piece made for a building is delivered straight from the Forge by a [Courier](
 
 - Ingots and nuggets from the [Smeltery](smeltery.md), and planks, sticks and chests from the [Sawmill](sawmill.md),
     carried straight to the Forge.
+- Ropes from the [Sawmill](sawmill.md), for rope hooks.
 - Diamonds, leather, cobblestone and torches, from the [Warehouse](warehouse.md).
 
 ### Enchanted books
@@ -131,3 +142,6 @@ Stick |     -      |      -
 - **Not the Blacksmith's tools**: what the Forge makes is never kept by its Blacksmith. It goes to the building that
     asked for it, or to the [Warehouse](warehouse.md).
 - **No worker, no production**: an empty or paused Forge makes nothing.
+- **Building materials**: every design uses the mod's [building blocks](../guides/building-blocks.md), such as shingle
+    roofs, from level 1. Leaded glass panes, arched windows and grain sacks are made by no workshop: craft them
+    yourself.

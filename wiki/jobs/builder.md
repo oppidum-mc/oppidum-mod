@@ -7,7 +7,7 @@ category: Building
 status: available
 building: builders-hut
 summary: The Builder's Hut's worker. Clears the ground and places every block of the village's buildings, then repairs, upgrades, demolishes and moves them.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -27,7 +27,8 @@ They work by day, and look for their site every 5 seconds. When they start a sit
     would: it takes the time to mine it, with the right tool. A chest or a barrel is emptied before it is broken. What
     they clear goes into their pockets, then into the hut's chests.
 - **Building**: they place the blocks from the bottom up, solid blocks first, then stairs, slabs, doors, lanterns and
-    the rest, and water last. Each block takes its shape from its neighbors, as if a player had placed it.
+    the rest, and water last. Within a layer, they finish what they can reach before moving. Each block takes its shape
+    from its neighbors, as if a player had placed it.
 - **Fetching materials**: when a material runs out in their pockets, they take more from the hut's chests. When it is
     nowhere, they wait at their hut until the [Couriers](courier.md) bring it.
 - **Finishing**: they take down their scaffolding, tell the village the site is done, and put back what is left in
@@ -35,8 +36,9 @@ They work by day, and look for their site every 5 seconds. When they start a sit
 
 ### Scaffolding
 
-They use Minecraft's scaffolding, like a player. When a block is out of reach, they build a column of scaffolding next
-to it, climb it and work from the top. Columns stay until the end of the site, then they take them down from top to
+They use Minecraft's scaffolding, like a player. When a block is out of reach, they build a column of scaffolding, climb
+it and work from the top. While building, they put it where they can reach the most blocks left to place: one column can
+serve several walls. Columns stay until the end of the site, then they take them down from top to
 bottom, which takes an axe. A column that stands on a block to clear is taken down first, and so are those of a
 cancelled site, before the next site.
 
