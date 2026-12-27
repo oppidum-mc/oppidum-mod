@@ -6,7 +6,7 @@ aliases: [required blocks, plan blocks, needed blocks, workstations, blocks per 
 category: General
 status: available
 summary: For players who make their own building plans. The blocks each building needs in its plan for its worker to do the job, level by level.
-source_commit: bfb3cde
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -197,21 +197,7 @@ Its page: [Fisherman's Hut](../buildings/fishermans-hut.md).
 
 Its page: [Lumberjack's Hut](../buildings/lumberjacks-hut.md).
 
-### Ranch
 
-| Level | Pen (grass blocks) | Chests | Barrels |
-|---|---|---|---|
-| 1 | 36 | 1 | 0 |
-| 2 | 71 | 1 | 2 |
-| 3 | 68 | 2 | 2 |
-| 4 | 63 | 3 | 2 |
-| 5 | 91 | 3 | 2 |
-
-- **Pen**: needed. Grass blocks with nothing on them, all at the same height, in a rectangle closed by fences and a
-    fence gate. Leave no other bare grass block in the plan: it would count as part of the pen.
-- **Chests and barrels**: for the wool, the meat, the feed and the tools.
-
-Its page: [Ranch](../buildings/ranch.md).
 
 ### Compost Yard
 
@@ -387,3 +373,5 @@ A plan of the **Miscellaneous** or **Decoration** category, such as a fountain o
     replace them.
 - **[Farm](../buildings/farm.md)**: a Farm of your own can be saved, but it cannot have fields around it. Keep the mod's
     one.
+- **[Ranch](../buildings/ranch.md)**: likewise, a Ranch of your own cannot have pens around it, and its
+    [Breeder](../jobs/breeder.md) would have nowhere to work. Keep the mod's one.

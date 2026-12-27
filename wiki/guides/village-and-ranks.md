@@ -2,11 +2,11 @@
 type: guide
 id: village-and-ranks
 name: Village and ranks
-aliases: [founding, found a village, ruler, rank, ranks, charter, census, bonuses, hamlet, market town, town, city, zone, dissolve]
+aliases: [founding, found a village, ruler, rank, ranks, charter, census, activity page, bonuses, hamlet, market town, town, city, zone, dissolve]
 category: General
 status: available
 summary: How to found a village, how far its zone reaches, how its population grows, and the five ranks with their conditions and bonuses.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -85,8 +85,8 @@ Every second, a village that meets all the conditions of the next rank rises to 
 - **Own conditions add up**: each rank also needs those of the ranks before it.
 - **Inhabitants**: all of them, children included.
 - **Buildings built**: finished, needing repair, being repaired, upgraded or moved, inside the border. Not counted:
-    construction sites, demolitions, the Town Hall, the Farm's fields, the Wall and Gate sections and the roads. The level
-    counted is the one reached: during an upgrade, the level before.
+    construction sites, demolitions, the Town Hall, the Farm's fields, the Ranch's pens, the Wall and Gate sections and
+    the roads. The level counted is the one reached: during an upgrade, the level before.
 - **One gate per side**: see the [Wall and Gate](../buildings/wall-and-gate.md).
 - **Sickness**: once the village first reaches the Village rank, its inhabitants can fall sick, for good. See
     [Inhabitants](inhabitants.md).
@@ -123,6 +123,48 @@ The Town Hall's window has two pages about the village as a whole:
     missing and how many minutes are left.
 - **Census**, from Town Hall level 2: population (adults, men, women, children, couples), the number of adults in each
     job, and the births, arrivals, deaths and departures of the last 7 days and since the founding.
+
+## The Activity pages
+
+### In a building's window
+
+The **Activity** page of a building shows what this building has done, from level 1, over the last 7 days and since the
+day it was ordered:
+
+- **[Sawmill](../buildings/sawmill.md), [Stonemason's Workshop](../buildings/stonemasons-workshop.md),
+    [Bakery](../buildings/bakery.md), [Forge](../buildings/forge.md), [Smeltery](../buildings/smeltery.md)**: items
+    made, including those made along the way, such as the planks of a door.
+- **[Lumberjack's Hut](../buildings/lumberjacks-hut.md), [Farm](../buildings/farm.md),
+    [Fisherman's Hut](../buildings/fishermans-hut.md), [Quarry](../buildings/quarry.md), [Mine](../buildings/mine.md)**:
+    items harvested. In the Mine, ores come first.
+- **[Refectory](../buildings/refectory.md)**: dishes cooked and meals served. **[Tavern](../buildings/tavern.md)**:
+    meals served.
+- **[Compost Yard](../buildings/compost-yard.md)**: leftovers composted and items made.
+- **[Warehouse](../buildings/warehouse.md)**: items the [Couriers](../jobs/courier.md) brought in and took out.
+- **[Couriers' Relay](../buildings/couriers-relay.md)**: deliveries made.
+- **[Builder's Hut](../buildings/builders-hut.md)**: blocks placed and sites completed.
+- **[Watchtower](../buildings/watchtower.md)**: monsters killed.
+- **[Infirmary](../buildings/infirmary.md)**: patients healed.
+- **[School](../buildings/school.md)**: school days. **[Library](../buildings/library.md)**: treatises written.
+- **[Enchanter](../buildings/enchanter.md)**: books enchanted and levels spent.
+
+Houses, the Market and the Ranch do not have this page. The numbers follow the building through upgrades, repairs and
+moves, and are lost when it is demolished. What you put in or take out yourself does not count.
+
+### In the Town Hall's window
+
+From Town Hall level 3, the **Activity** page adds up the work of the whole village, over the last 7 days and since the
+founding:
+
+- **Food**: dishes and breads, crops and fishing, meals served.
+- **Materials**: wood, stone and earth, ores and ingots.
+- **Crafts**: the other items made by the workshops.
+- **Construction**: blocks placed, sites completed.
+- **Defense**: monsters killed.
+- **Village life**: deliveries, patients healed, school days, treatises written, books enchanted.
+- **Most produced items**: the first ten.
+
+The village counts from its founding, even before the page opens, and demolishing a building takes nothing away.
 
 ## Dissolving a village
 

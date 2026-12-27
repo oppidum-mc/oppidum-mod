@@ -7,7 +7,7 @@ category: Industry
 status: available
 building: sawmill
 summary: The Sawmill's worker. Saws logs into planks and makes the village's wooden pieces, tools and sword included.
-source_commit: e21def0
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -21,8 +21,9 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
 ## What they do
 
 - **Sawing**: at the saws of the building (its stonecutters), for planks, sticks, slabs, stairs, pressure plates,
-    buttons and wood blocks.
-- **Assembling**: at its crafting table, for everything else, such as doors, chests, boats and wooden tools.
+    buttons, wood blocks, beams, shingle roofs and trade signs.
+- **Assembling**: at its crafting table, for everything else, such as doors, chests, boats, furniture and wooden
+    tools.
 - **Stripping**: at a saw, axe in hand, for stripped logs and stripped wood blocks. Each one wears the axe by one
     point.
 - **Storing**: with nothing left to make, they put away what they produced.
@@ -41,6 +42,8 @@ Each craft earns one point of mastery, even when it gives several items: four pl
     [Sawmill](../buildings/sawmill.md) and keep it. If there is none, the building asks the [Couriers](courier.md) for one.
 - **Logs**: brought by the [Couriers](courier.md) from the [Warehouse](../buildings/warehouse.md), in the wood to saw.
     Stems for Nether wood, bamboo for bamboo.
+- **Other ingredients**: for some of the mod's [building blocks](../guides/building-blocks.md), such as daub or string,
+    also brought by the Couriers.
 
 At level 1, only a wooden or stone axe without enchantments will do. Higher levels allow better ones: see
 [Jobs and mastery](../guides/jobs-and-mastery.md).

@@ -9,7 +9,7 @@ max_level: 5
 jobs: [stonemason]
 unlock: A finished Builder's Hut in the village.
 summary: The village's stone workshop. Its Stonemason cuts and fires every stone piece the village is missing, from bricks to slabs and stairs.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -51,9 +51,9 @@ Each level keeps the recipes of the levels before it.
 | Level | Stonecutters | Furnaces | Chests | Barrels | Known | To work out |
 |---|---|---|---|---|---|---|
 | 1 | 2 | 1 | 1 | 0 | Stone, stone bricks, polished andesite, diorite and granite, bricks, brick blocks, furnaces | Slabs, stairs |
-| 2 | 3 | 1 | 2 | 0 | - | Smooth stone, walls, chiseled stone bricks, cracked stone bricks, stone pressure plates and buttons, clay blocks, terracotta, flower pots and decorated pots |
-| 3 | 4 | 2 | 4 | 1 | - | Sandstone, smooth sandstone, dripstone and amethyst blocks |
-| 4 | 5 | 2 | 5 | 1 | - | Deepslate, cracked deepslate, Nether bricks, blackstone, cracked Nether bricks, basalt, quartz, smooth quartz |
+| 2 | 3 | 1 | 2 | 0 | - | Smooth stone, walls, chiseled stone bricks, cracked stone bricks, stone pressure plates and buttons, clay blocks, terracotta, flower pots and decorated pots, chimney pots, daub |
+| 3 | 4 | 2 | 4 | 1 | - | Sandstone, smooth sandstone, dripstone and amethyst blocks, clay tile roofs, arches and large arches |
+| 4 | 5 | 2 | 5 | 1 | - | Deepslate, cracked deepslate, slate roofs, Nether bricks, blackstone, cracked Nether bricks, basalt, quartz, smooth quartz |
 | 5 | 5 | 3 | 6 | 1 | - | Tuff, End stone bricks, prismarine |
 
 - **Known**: what the workshop can make right away.
@@ -69,6 +69,8 @@ The grindstones of its plans are decoration.
     Minecraft 1.21.1.
 - Not glass, and not recipes that mix stone with something else, such as mossy stone, purpur, levers or pistons.
 - A family covers every stone: once slabs are known, the workshop makes the slabs of all its stones.
+- The mod's stone and clay [building blocks](../guides/building-blocks.md): chimney pots, daub, clay tile roofs, slate
+    roofs, arches and large arches. The [Sawmill](sawmill.md) asks for daub, for its timber-framed daub.
 
 ### What it makes first
 
@@ -84,6 +86,7 @@ the [Warehouse](warehouse.md).
 - Cobblestone, andesite, diorite, granite, sand, red sand, cobbled deepslate and tuff: from the [Quarry](quarry.md), the
     [Mine](mine.md) or you.
 - Clay balls, pointed dripstone and amethyst shards: no job gathers them. Bring them yourself.
+- Wheat, for daub: from the [Farm](farm.md).
 - Netherrack, blackstone, basalt, Nether quartz, End stone and prismarine shards: out of the village's reach. Bring them
     yourself.
 - Fuel for the furnaces, chosen on the **Fuel** page.

@@ -7,7 +7,7 @@ category: Industry
 status: available
 building: stonemasons-workshop
 summary: The Stonemason's Workshop's worker. Cuts, assembles and fires the stone pieces the village is missing.
-source_commit: e21def0
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -21,9 +21,10 @@ building is finished. With "Chosen by the player", you pick who takes it on the 
 ## What they do
 
 - **Cutting**: at the stonecutters of the plan, with Minecraft's stonecutter recipes: a block gives a block, a stair,
-    two slabs or a wall.
+    two slabs or a wall. Clay tile roofs, slate roofs and arches are cut there too.
 - **Assembling**: at the crafting table, for what is not cut: sandstone, brick blocks, furnaces, clay blocks, stone
-    pressure plates and buttons, flower pots, decorated pots, quartz and prismarine blocks…
+    pressure plates and buttons, flower pots, decorated pots, chimney pots, daub, large arches, quartz and prismarine
+    blocks…
 - **Firing**: at the furnaces of the plan, Minecraft does the firing, 10 seconds per block and per furnace. They take
     out what is fired, put in what is missing, no more, and add just the fuel needed.
 - **Storing**: with nothing left to make, they put away what they produced.

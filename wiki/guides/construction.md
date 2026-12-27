@@ -2,11 +2,11 @@
 type: guide
 id: construction
 name: Construction
-aliases: [building stick, catalog, placement, ghost, construction site, build, upgrade, upgrades, repair, needs repair, demolish, demolition, move, relocation]
+aliases: [building stick, catalog, variant, variants, building designs, placement, ghost, construction site, build, upgrade, upgrades, repair, needs repair, demolish, demolition, move, relocation]
 category: General
 status: available
 summary: How to order a building with the Building Stick, how the Builder builds it, and how to upgrade, repair, demolish or move it.
-source_commit: a076ca4
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -44,8 +44,8 @@ level.
 
 A building is greyed out, with the reason, when it cannot be placed now: no Builder's Hut available, its block missing
 from your inventory, "Coming soon", or a rule of its own (the [Couriers' Relay](../buildings/couriers-relay.md) needs a
-Warehouse, the [Watchtower](../buildings/watchtower.md) a limit). The Farm's fields are not in the catalog: they are
-built from the [Farm](../buildings/farm.md).
+Warehouse, the [Watchtower](../buildings/watchtower.md) a limit). The Farm's fields and the Ranch's pens are not in the
+catalog: they are built from the [Farm](../buildings/farm.md) and the [Ranch](../buildings/ranch.md).
 
 You can add buildings made by other players to the catalog, or your own:
 see [Your own building plans](your-own-building-plans.md).
@@ -59,6 +59,9 @@ turn), then **Confirm** or cancel. Shift + click moves it by 5 blocks.
 - You can walk with the panel open. **Escape** closes the panel without erasing the ghost, so you can look around;
     right-click with the Building Stick, or press B, to resume.
 - **◀ Level N / M ▶** shows the ghost of another level, placed as the upgrade will place it. Only level 1 is ordered.
+- **◀ Variant 1/4 ▶**, for a building that has several designs: the ghost changes in place. The designs only differ by
+    their look: same job, same levels, same equipment. For now, the [Forge](../buildings/forge.md) has four and the
+    [Ranch](../buildings/ranch.md) three. A building keeps its design for good, upgrades included.
 - A **blue** outline shows the space reserved for the building up to its maximum level. **Orange** warns that it will
     go beyond the village zone at its maximum level; **red** shows what it overlaps.
 - The status line says in red what is wrong: "Outside the village zone", or that it overlaps another building or a
@@ -81,7 +84,8 @@ The Builder works in a strict order:
 
 1. **Clearing**: every block in the way that is not in the plan is removed, top to bottom. Chests and barrels are
     emptied first, and nothing spills on the ground.
-2. **Building**, bottom to top: solid blocks first, then the rest (stairs, slabs, doors, lanterns…), then water.
+2. **Building**, bottom to top: solid blocks first, then the rest (stairs, slabs, doors, lanterns…), then water. Within
+    a layer, the Builder first places what they can reach without moving.
 
 Each block takes its shape from its neighbors, as if a player had placed it. Where the plan has grass, the Builder lays
 dirt, and the grass spreads by itself. Lava and fire are never placed.
@@ -125,8 +129,8 @@ and the members are told. Put the block back yourself and it is fine again.
 Click **Start the repair** on the **Building** page of its window: the Builder puts back every block of the plan and
 removes what was added. The building stays in use during the repair.
 
-Some changes are tolerated: grass on dirt, tilled soil, the crops of the fields, frozen water, oxidized copper, a
-chipped or damaged anvil, a gate turned by a player, and any block where the plan has a fill block.
+Some changes are tolerated: grass on dirt, flowers, tilled soil, the crops of the fields, frozen water, oxidized copper,
+a chipped or damaged anvil, a gate turned by a player, and any block where the plan has a fill block.
 
 ## Demolishing
 
@@ -138,12 +142,12 @@ recovered as a player would (glass breaks) and stored in the Builder's Hut; the 
 **Cancel the demolition** at any time: the building stays, and needs repair.
 
 The Town Hall can never be demolished. Some buildings have rules of their own: the Watchtower warns about lost chunks,
-and a Farm's fields are demolished with it.
+and a Farm's fields or a Ranch's pens are demolished with it.
 
 ## Moving
 
-On the **Building** page: **Move**, next to **Demolish**, with the same conditions. A building with a Blueprint Sign
-cannot be moved.
+On the **Building** page: **Move**, next to **Demolish**, with the same conditions. A building with a Blueprint Sign,
+a Farm with fields and a Ranch with pens cannot be moved.
 
 1. The ghost starts at the building's place: same plan, same level, rotation allowed. The new place may overlap the old
     one. Confirm.

@@ -6,7 +6,7 @@ aliases: [install a plan, import a plan, add a plan, download a plan, custom pla
 category: General
 status: available
 summary: How to install a building plan another player gave you, and how to design, save and share your own.
-source_commit: bfb3cde
+source_commit: 8062d74
 ---
 
 ## Overview
@@ -85,6 +85,8 @@ Build it in the world as it should look once finished.
 - **Empty space counts**: inside the area you select, the Builder clears everything your model leaves empty.
 - **Room to work**: leave the inhabitants a way to the building's block, the chests and the workstations: doors,
     2 blocks of height, no dead end.
+- **Medieval blocks**: the mod has its own roofs, timber framing, arches and furniture: see
+    [Building blocks](building-blocks.md).
 - **Survival blocks only**: the village must be able to get every block. Lava and fire are never placed, and cauldrons
     are built empty.
 - **Only blocks are saved**: not what chests hold, nor the text of signs, nor item frames, paintings and armor stands.
@@ -154,8 +156,11 @@ the files of a building that stands in a village either: the game would no longe
 
 ## Good to know
 
-- **Not possible**: your own [Town Hall](../buildings/town-hall.md), [Barracks](../buildings/barracks.md) or fields. A
-    Farm of your own cannot have fields around it: keep the mod's [Farm](../buildings/farm.md).
+- **Not possible**: your own [Town Hall](../buildings/town-hall.md), [Barracks](../buildings/barracks.md), fields or
+    pens. A Farm of your own cannot have fields around it, nor a Ranch of your own pens: keep the mod's
+    [Farm](../buildings/farm.md) and [Ranch](../buildings/ranch.md).
+- **Not a variant**: a plan of your own does not join the designs of the mod's building, under **◀ Variant ▶**. It has
+    its own line in the catalog.
 - **Walls**: only the mod's [Wall and Gate](../buildings/wall-and-gate.md) counts for the rank of the village.
 - **Blocks from other mods**: a player who does not have the mod gets the plan without these blocks.
 - **A set with its own style**, such as Japanese or Far West: a plan of your own cannot be given a style. Put it in the
